@@ -1,0 +1,67 @@
+## Keybindings
+> Universal
+- MonBrightnessUp : Brightness Up 5%
+- MonBrightnessDown : Brightness Down 5%
+- AudioRaiseVolume : Volume Up 5%
+- AudioLowerVolume : Volume Down 5%
+- AudioMute : Volume Toggle (mute)
+- AudioStop : MPD Stop
+- AudioPlay : MPD Toggle (play/pause)
+- AudioPrev : MPD Previous Song
+- AudioNext : MPD Next Song
+- Print : Screenshot Now
+- Super-Left : Move Focus Window/Container to Left
+- Super-Up : Move Focus Window/Container to Up 
+- Super-Right : Move Window/Container Focus to Right 
+- Super-Down : Move Window/Container Focus to Down 
+- Super-Shift-Left : Move Focused Window/Container to Left
+- Super-Shift-Up : Move Focused Window/Container to Up
+- Super-Shift-Right : Move Focused Window/Container to Right
+- Super-Shift-Down : Move Focused Window/Container to Down
+- Super-1/2/3/4/-- : Move to Workspace number ..
+- Super-Shift-1/2/3/4/-- : Move Focused Window/Container to Workspace number ..
+- Super-Enter : Open Terminal
+- Super-C : Close Window/Container
+- Super-F : Toggle Fullscreen
+- Super-L : Lockscreen
+- Super-R : Launch Apps/Run
+- Super-F12 : networkmanager_dmenu
+- Super-PageUp : Brightness Menu
+- Super-PageDown : Volume Menu
+- Super-Shift-E : Logout Menu
+- Super-Shift-R : Window Manager Restart/Reconfigure
+- Super-Print : Screenshot Menu
+
+> Openbox
+- Alt-Space : Show Window/Container Menu
+- Alt-Tab : Switch Next App
+- Alt-Shift-Tab : Switch Previous App
+- Super-Space : Show Desktop Menu
+- Super-T : Toggle Window/Container Decorations (titlebar,etc)
+- Super-T : Toggle Window/Container Decorations (titlebar,etc)
+- Super-X : Toggle Maximize Window/Container
+- Super-Z : Toggle Iconify (minimize focused Window/Container)
+- Super-D : Toggle Desktop
+
+> I3wm
+- Alt-R : Container Resize
+- Super-A : Focus Parent
+- Super-H : New Container Split Horizontal
+- Super-V : New Container Split Vertical
+- Super-Q : New Container Spit Toggled H/V
+- Super-E : Change Layout Split (toggled)
+- Super-W : Change Layout Tabbed
+- Super-S : Change Layout Stacking
+- Super-X : Floating Toggle
+- Super-N : Toggle Border Normal
+- Super-U : Toggle Border None
+- Super-Y : Toggle Border Pixel 1
+- Super-Z : Toggle Floating Container Focus
+- Super-B : Move to Back and Forth Workspace
+- Super-Shift-B : Move Focused Container to Back and Forth Workspace
+- Super-Shift-S : Toggle Sticky
+- Super-Shift-G : Toggle Gaps
+- Super-Ctrl-Left : Move to Left Workspace
+- Super-Ctrl-Right : Move to Right Workspace
+- Super-Minus : Move Focused Container to Scratchpad
+- Super-Shift-Minus : Toggle Show Scratchpad
