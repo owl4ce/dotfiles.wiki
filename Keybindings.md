@@ -1,4 +1,3 @@
-## Keybindings
 > Universal
 - MonBrightnessUp : Brightness Up 5%
 - MonBrightnessDown : Brightness Down 5%
