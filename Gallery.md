@@ -1,4 +1,4 @@
-## SLiM :cloud: ᴮˡᵘᵉ ˢᵏʸ
+## SLiM - ᴮˡᵘᵉ ˢᵏʸ :cloud:
 ![SLiM](https://i.ibb.co/cTfypRV/SLiM8.png)
 
 <br>
