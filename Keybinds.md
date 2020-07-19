@@ -4,7 +4,7 @@
 | <kbd>Brightness Up</kbd> | Brightness Up 5% |
 | <kbd>Brightness Down</kbd> | Brightness Down 5% |
 | <kbd>Audio Raise Volume</kbd> | Volume Up 5% |
-| <kbd>Audio Lower Volume<</kbd> | Volume Down 5% |
+| <kbd>Audio Lower Volume</kbd> | Volume Down 5% |
 | <kbd>Audio Mute</kbd> | Volume Toggle (mute) |
 | <kbd>Audio Stop</kbd> | MPD Stop |
 | <kbd>Audio Play</kbd> | MPD Toggle (play/pause) |
