@@ -1,5 +1,6 @@
-| Key | Response |
-|-----------------------------|-------------------------------------------------------|
+### Keyboard
+| Key | Action |
+|:---:|:---:|
 | <kbd>Brightness Up</kbd> | Brightness Up 5% |
 | <kbd>Brightness Down</kbd> | Brightness Down 5% |
 | <kbd>Audio Raise Volume</kbd> | Volume Up 5% |
@@ -10,40 +11,47 @@
 | <kbd>AudioPrev</kbd> | MPD Previous Song |
 | <kbd>AudioNext</kbd> | MPD Next Song |
 | <kbd>Print Screen</kbd> | Screenshot Now |
-| <kbd>super + ←</kbd> | Move Focus Window/Container to Left |
-| <kbd>super + Up</kbd> | Move Focus Window/Container to Up |
-| <kbd>super + right</kbd> | Move Window/Container Focus to Right |
-| <kbd>Super + Down</kbd> | Move Window/Container Focus to Down |
-| <kbd>Super + Shift + left</kbd> | Move Focused Window/Container to Left |
-| <kbd>Super + shift + up</kbd> | Move Focused Window/Container to Up |
-| <kbd>Super + shift + right</kbd> | Move Focused Window/Container to Right |
-| <kbd>Super + shift + down</kbd> | Move Focused Window/Container to Down |
-| <kbd>Super + 1/2/3/4/5/6/7/8 | Move to Workspace number ... |
-| <kbd>Super + shift-1/2/3/4/5/6/7/8 | Move Focused Window/Container to Workspace number ... |
-| <kbd>Super + enter | Open Terminal |
-| <kbd>Super + c | Close Window/Container |
-| <kbd>Super + f | Toggle Fullscreen |
-| <kbd>Super + l | Lockscreen |
-| <kbd>Super + r | Launch Apps/Run |
-| <kbd>Super-F12 | networkmanager_dmenu |
-| <kbd>Super-PageUp | Brightness Menu |
-| <kbd>Super-PageDown | Volume Menu |
-| <kbd>Super-Shift-E | Logout Menu |
-| <kbd>Super-Shift-R | Window Manager Restart/Reconfigure |
-| <kbd>Super-Print | Screenshot Menu |
-| <kbd>Super-Space | Show Desktop Menu |
-| <kbd>Super-T | Toggle Window/Container Decorations (titlebar,etc) |
-| <kbd>Super-X | Toggle Maximize Window/Container |
-| <kbd>Super-Z | Toggle Iconify (minimize focused Window/Container) |
-| <kbd>Super-D | Toggle Desktop |
-| <kbd>Super-M | Show MPD Notification |
-| <kbd>Alt-Space | Show Window/Container Menu |
-| <kbd>Alt-Tab | Switch Next App |
-| <kbd>Alt-Shift-Tab | Switch Previous App |
-| <kbd>Super-LeftMouse | Move Window/Container |
-| <kbd>Super-RightMouse | Resize Window/Container |
+| <kbd>Super + Left</kbd> | Move Focus Window to Left |
+| <kbd>Super + Up</kbd> | Move Focus Window to Up |
+| <kbd>Super + Right</kbd> | Move Window Focus to Right |
+| <kbd>Super + Down</kbd> | Move Window Focus to Down |
+| <kbd>Super + Shift + Left</kbd> | Move Focused Window to Left |
+| <kbd>Super + Shift + Up</kbd> | Move Focused Window to Up |
+| <kbd>Super + Shift + Right</kbd> | Move Focused Window to Right |
+| <kbd>Super + Shift + Down</kbd> | Move Focused Window to Down |
+| <kbd>Super + 1/2/3/4/5/6/7/8</kbd> | Move to Workspace number ... |
+| <kbd>Super + Shift + 1/2/3/4/5/6/7/8</kbd> | Move Focused Window to Workspace number ... |
+| <kbd>Super + Enter</kbd> | Open Terminal |
+| <kbd>Super + C</kbd> | Close Window |
+| <kbd>Super + F</kbd> | Toggle Fullscreen |
+| <kbd>Super + L</kbd> | Lockscreen |
+| <kbd>Super + R</kbd> | Launch Apps/Run |
+| <kbd>Super + F12</kbd> | networkmanager_dmenu |
+| <kbd>Super + Page Up</kbd> | Brightness Menu |
+| <kbd>Super + Page Down</kbd> | Volume Menu |
+| <kbd>Super + Shift + E</kbd> | Logout Menu |
+| <kbd>Super + Shift + R</kbd> | Window Manager Restart/Reconfigure |
+| <kbd>Super + Print</kbd> | Screenshot Menu |
+| <kbd>Super + Space</kbd> | Show Desktop Menu |
+| <kbd>Super + T</kbd> | Toggle Window Decorations (titlebar,etc) |
+| <kbd>Super + X</kbd> | Toggle Maximize Window |
+| <kbd>Super + Z</kbd> | Toggle Iconify (minimize focused Window) |
+| <kbd>Super + D</kbd> | Toggle Desktop |
+| <kbd>Super + M</kbd> | Show MPD Notification |
+| <kbd>Alt + Space</kbd> | Show Window Menu |
+| <kbd>Alt + Tab</kbd> | Switch Next App |
+| <kbd>Alt + Shift + Tab</kbd> | Switch Previous App |
+| <kbd>Alt + Left Click (hold)</kbd> | Move Window |
+| <kbd>Alt + Right Click (hold)</kbd> | Resize Window |
+| <kbd>Alt + Scroll Up/Down</kbd> | Move Workspace Prev/Next |
+| <kbd>Ctrl + Escape</kbd> | Show Notification History |
+| <kbd>Ctrl + Space</kbd> | Clear Current Notification |
+| <kbd>Ctrl + Shift + Space</kbd> | Clear All Current Notification |
 
 
-| Ctrl-Escape | Show Notification History |
-| Ctrl-Space | Clear Current Notification |
-| Ctrl-Shift-Space | Clear All Current Notification |
+### Mouse on the desktop
+| Key | Action |
+|:---:|:---:|
+| `Right Click` | Show Desktop Menu |
+| `Middle Click` | Show Desktop Workspace |
+| `Scroll Up/Down` | Move Workspace Prev/Next |
