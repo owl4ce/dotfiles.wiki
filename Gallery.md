@@ -1,4 +1,4 @@
-# <p align="center">:cloud: SLiM - Blue Sky</p>
+#<p align="center">:cloud: SLiM - Blue Sky</p>
 ![SLiM](https://i.ibb.co/cTfypRV/SLiM8.png)
 
 <br>
