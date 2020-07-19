@@ -1,15 +1,15 @@
 ### Keyboard
 | Key | Action |
-|:---:|:---:|
+|---|---|
 | <kbd>Brightness Up</kbd> | Brightness Up 5% |
 | <kbd>Brightness Down</kbd> | Brightness Down 5% |
 | <kbd>Audio Raise Volume</kbd> | Volume Up 5% |
 | <kbd>Audio Lower Volume<</kbd> | Volume Down 5% |
 | <kbd>Audio Mute</kbd> | Volume Toggle (mute) |
-| <kbd>AudioStop</kbd> | MPD Stop |
-| <kbd>AudioPlay</kbd> | MPD Toggle (play/pause) |
-| <kbd>AudioPrev</kbd> | MPD Previous Song |
-| <kbd>AudioNext</kbd> | MPD Next Song |
+| <kbd>Audio Stop</kbd> | MPD Stop |
+| <kbd>Audio Play</kbd> | MPD Toggle (play/pause) |
+| <kbd>Audio Prev</kbd> | MPD Previous Song |
+| <kbd>Audio Next</kbd> | MPD Next Song |
 | <kbd>Print Screen</kbd> | Screenshot Now |
 | <kbd>Super + Left</kbd> | Move Focus Window to Left |
 | <kbd>Super + Up</kbd> | Move Focus Window to Up |
@@ -51,7 +51,7 @@
 
 ### Mouse on the desktop
 | Key | Action |
-|:---:|:---:|
+|---|---|
 | `Right Click` | Show Desktop Menu |
 | `Middle Click` | Show Desktop Workspace |
 | `Scroll Up/Down` | Move Workspace Prev/Next |
