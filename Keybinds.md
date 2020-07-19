@@ -58,6 +58,7 @@
 | `Scroll Up/Down` | Move Workspace Prev/Next |
 
 ### Mouse on window titlebar
+| Key | Action |
 |---|---|
 | `Hover` | Focus and Raise Window |
 | `Left Click` | Focus and Raise Window |
