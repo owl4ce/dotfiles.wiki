@@ -48,6 +48,7 @@
 | <kbd>Ctrl + Space</kbd> | Clear Current Notification |
 | <kbd>Ctrl + Shift + Space</kbd> | Clear All Current Notification |
 
+<br>
 
 ### Mouse on the desktop
 | Key | Action |
@@ -55,3 +56,10 @@
 | `Right Click` | Show Desktop Menu |
 | `Middle Click` | Show Desktop Workspace |
 | `Scroll Up/Down` | Move Workspace Prev/Next |
+
+### Mouse on window titlebar
+|---|---|
+| `Hover` | Focus and Raise Window |
+| `Left Click` | Focus and Raise Window |
+| `Right Click` | Show Window Menu |
+| `Middle Click` |  Switch Window |
