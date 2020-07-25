@@ -5,7 +5,7 @@
 
 ## ᴇʏᴇᴄᴀɴᴅʏ ᴛʜᴇᴍᴇ  ᴮʳⁱᵍʰᵗ ˢᵏʸ  :sunny:
 ![E1](https://i.ibb.co/JqMbcxz/OPENBOX10-EYECANDY1.png)
-![E2](https://i.ibb.co/86sYN5p/OPENBOX10-EYECANDY2.png)
+![E2](https://i.ibb.co/z4M5gFz/OPENBOX10-EYECANDY2.png)
 ![E3](https://i.ibb.co/wWjHvQ7/OPENBOX10-EYECANDY3.png)
 
 <br>
