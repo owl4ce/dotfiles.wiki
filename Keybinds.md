@@ -50,6 +50,21 @@
 
 <br>
 
+### URxvt Term (required: xclip & extensions <u>~/.urxvt/ext/</u>)
+| Key | Action |
+|---|---|
+| <kbd>Ctrl + Shift + T</kbd> | New Tab |
+| <kbd>Ctrl + Shift + R</kbd> | Rename Current Tab |
+| <kbd>Ctrl + Shift + W</kbd> | Close Current Tab |
+| <kbd>Ctrl + Page Up</kbd> | Jump Next Tab |
+| <kbd>Ctrl + Page Down</kbd> | Jump Previous Tab |
+| <kbd>Ctrl + Shift + Page Up</kbd> | Move Current Tab to Next |
+| <kbd>Ctrl + Shift + Page Down</kbd> | Move Current Tab to Previous |
+| <kbd>Alt + C</kbd> | Copy Selected Text |
+| <kbd>Alt + V</kbd> | Paste Selected Text |
+| <kbd>Alt + S</kbd> | Search Text |
+| <kbd>Alt + Escape</kbd> | Activate Text Selection |
+
 ### Mouse on the desktop
 | Key | Action |
 |---|---|
