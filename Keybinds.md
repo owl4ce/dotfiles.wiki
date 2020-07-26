@@ -65,12 +65,16 @@
 | <kbd>Alt + S</kbd> | Search Text |
 | <kbd>Alt + Escape</kbd> | Activate Text Selection |
 
+<br>
+
 ### Mouse on the desktop
 | Key | Action |
 |---|---|
 | `Right Click` | Show Desktop Menu |
 | `Middle Click` | Show Desktop Workspace |
 | `Scroll Up/Down` | Move Workspace Prev/Next |
+
+<br>
 
 ### Mouse on window titlebar
 | Key | Action |
