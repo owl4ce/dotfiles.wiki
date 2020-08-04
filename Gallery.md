@@ -1,9 +1,7 @@
 ## SLiM  ᴮˡᵘᵉ ˢᵏʸ  :cloud:
-![blue-sky](https://i.ibb.co/VvR8FNT/SLiM8.png)
+![blue-sky](https://i.ibb.co/TtSBVS6/SLiM.png)
 
 <br>
-
-# Unknown Episode: Stuck in Stack
 
 ## ᴇʏᴇᴄᴀɴᴅʏ ᴛʜᴇᴍᴇ  ᶜᵃˢᵗˡᵉ  :sunny:
 ![castle](https://i.ibb.co/Mpt9nZs/A.png)
@@ -22,4 +20,4 @@
 <br>
 
 ## ʀᴏꜰɪ ᴀᴘᴘꜱ  :rocket:
-![rofi-apps](https://i.ibb.co/n7mw24J/ROFI-APPS.gif)
+![rofi-apps](https://i.ibb.co/bPtvyj1/ROFI-APPS.gif)
