@@ -1,21 +1,25 @@
 ## SLiM  ᴮˡᵘᵉ ˢᵏʸ  :cloud:
-![SLiM](https://i.ibb.co/cTfypRV/SLiM8.png)
+![blue-sky](https://i.ibb.co/VvR8FNT/SLiM8.png)
 
 <br>
 
-## ᴇʏᴇᴄᴀɴᴅʏ ᴛʜᴇᴍᴇ  ᴮʳⁱᵍʰᵗ ˢᵏʸ  :sunny:
-![E1](https://i.ibb.co/JqMbcxz/OPENBOX10-EYECANDY1.png)
-![E2](https://i.ibb.co/z4M5gFz/OPENBOX10-EYECANDY2.png)
-![E3](https://i.ibb.co/wWjHvQ7/OPENBOX10-EYECANDY3.png)
+# Unknown Episode: Stuck in Stack
+
+## ᴇʏᴇᴄᴀɴᴅʏ ᴛʜᴇᴍᴇ  ᶜᵃˢᵗˡᵉ  :sunny:
+![castle](https://i.ibb.co/Mpt9nZs/A.png)
+
+## ᴇʏᴇᴄᴀɴᴅʏ ᴛʜᴇᴍᴇ  ˢᵏʸ  :sunny:
+![sky](https://i.ibb.co/qRHNFzF/B.png)
 
 <br>
 
-## ᴍᴇᴄʜᴀɴɪᴄᴀʟ ᴛʜᴇᴍᴇ  ᴰᵃʳᵏ  :new_moon:
-![M1](https://i.ibb.co/yfhQ97V/OPENBOX10-MECHANICAL1.png)
-![M2](https://i.ibb.co/SRvFf0R/OPENBOX10-MECHANICAL2.png)
-![M3](https://i.ibb.co/6gjpRy4/OPENBOX10-MECHANICAL3.png)
+## ᴍᴇᴄʜᴀɴɪᴄᴀʟ ᴛʜᴇᴍᴇ  ᵖᶜ & ᵍᵃᵐᵉᵇᵒʸ  :new_moon:
+![pc-gameboy](https://i.ibb.co/Y0VGFsT/C.png)
+
+## ᴍᴇᴄʜᴀɴɪᴄᴀʟ ᴛʜᴇᴍᴇ  ᵏᵉʸᵇᵒᵃʳᵈ  :new_moon:
+![keyboard](https://i.ibb.co/4N4MsW6/D.png)
 
 <br>
 
 ## ʀᴏꜰɪ ᴀᴘᴘꜱ  :rocket:
-![ROFI](https://i.ibb.co/CnsT2WN/ROFI-APPS.gif)
+![rofi-apps](https://i.ibb.co/n7mw24J/ROFI-APPS.gif)
