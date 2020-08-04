@@ -30,6 +30,7 @@
 | <kbd>Super + Page Up</kbd> | Brightness Menu |
 | <kbd>Super + Page Down</kbd> | Volume Menu |
 | <kbd>Super + Shift + E</kbd> | Logout Menu |
+| <kbd>Super + Shift + M</kbd> | MPD Menu |
 | <kbd>Super + Shift + R</kbd> | Window Manager Restart/Reconfigure |
 | <kbd>Super + Print</kbd> | Screenshot Menu |
 | <kbd>Super + Space</kbd> | Show Desktop Menu |
