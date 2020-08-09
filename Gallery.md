@@ -12,7 +12,7 @@
 <br>
 
 ## ᴍᴇᴄʜᴀɴɪᴄᴀʟ ᴛʜᴇᴍᴇ  ᵖᶜ & ᵍᵃᵐᵉᵇᵒʸ  :new_moon:
-![pc-gameboy](https://i.ibb.co/Y0VGFsT/C.png)
+![pc-gameboy](https://i.ibb.co/Kyts8yS/C.png)
 
 ## ᴍᴇᴄʜᴀɴɪᴄᴀʟ ᴛʜᴇᴍᴇ  ᵏᵉʸᵇᵒᵃʳᵈ  :new_moon:
 ![keyboard](https://i.ibb.co/4N4MsW6/D.png)
