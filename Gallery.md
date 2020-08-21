@@ -15,7 +15,7 @@
 ![pc-gameboy](https://i.ibb.co/Kyts8yS/C.png)
 
 ## ᴍᴇᴄʜᴀɴɪᴄᴀʟ ᴛʜᴇᴍᴇ  ᵏᵉʸᵇᵒᵃʳᵈ  :new_moon:
-![keyboard](https://i.ibb.co/tLZKLJs/D.png)
+![keyboard](https://i.ibb.co/58Qfwkg/D.png)
 
 <br>
 
