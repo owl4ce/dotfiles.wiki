@@ -1,23 +1,24 @@
-## SLiM  ᴮˡᵘᵉ ˢᵏʸ  :cloud:
-![blue-sky](https://i.ibb.co/TtSBVS6/SLiM.png)
+## ᴍɪɴɪᴍᴀʟ ᴍᴏᴅᴇ  ᵇᵒᵗʰ ᵗʰᵉᵐᵉˢ  :art:
+![raining](https://i.ibb.co/zm9Yt1x/A.png)
+![flower](https://i.ibb.co/p3Sbb28/B.png)
 
 <br>
 
 ## ᴇʏᴇᴄᴀɴᴅʏ ᴛʜᴇᴍᴇ  ᶜᵃˢᵗˡᵉ  :sunny:
-![castle](https://i.ibb.co/Mpt9nZs/A.png)
+![castle](https://i.ibb.co/3TBnTxC/C.png)
 
 ## ᴇʏᴇᴄᴀɴᴅʏ ᴛʜᴇᴍᴇ  ˢᵏʸ  :sunny:
-![sky](https://i.ibb.co/qRHNFzF/B.png)
+![sky](https://i.ibb.co/mX0dkq4/E.png)
 
 <br>
 
 ## ᴍᴇᴄʜᴀɴɪᴄᴀʟ ᴛʜᴇᴍᴇ  ᵖᶜ & ᵍᵃᵐᵉᵇᵒʸ  :new_moon:
-![pc-gameboy](https://i.ibb.co/Kyts8yS/C.png)
+![pc-gameboy](https://i.ibb.co/ByPYw4z/D.png)
 
 ## ᴍᴇᴄʜᴀɴɪᴄᴀʟ ᴛʜᴇᴍᴇ  ᵏᵉʸᵇᵒᵃʳᵈ  :new_moon:
-![keyboard](https://i.ibb.co/58Qfwkg/D.png)
+![keyboard](https://i.ibb.co/8542N5g/F.png)
 
 <br>
 
 ## ʀᴏꜰɪ ᴀᴘᴘꜱ  :rocket:
-![rofi-apps](https://i.ibb.co/bPtvyj1/ROFI-APPS.gif)
+![rofi-apps](https://i.ibb.co/NNjKCpG/ROFI-APPS.gif)
