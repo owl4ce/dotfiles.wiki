@@ -20,5 +20,10 @@
 
 <br>
 
+## ꜱʟɪᴍ  ᴮˡᵘᵉˢᵏʸ  :partly_sunny:
+![bluesky](https://i.ibb.co/42S8QXJ/slim-bluesky.png)
+
+<br>
+
 ## ʀᴏꜰɪ ᴀᴘᴘꜱ  :rocket:
 ![rofi-apps](https://i.ibb.co/NNjKCpG/ROFI-APPS.gif)
