@@ -3,7 +3,7 @@
 | Audio Volume Control   | amixer, pavucontrol                                                                                  |
 | Brightness Handler     | [brightnessctl](https://github.com/Hummer12007/brightnessctl)                                        |
 | Wallpaper Setter       | nitrogen                                                                                             |
-| Power Manager          | xfce4-power-manager                                                                                  |
+| Power Manager          | xfce4-power-manager (default disabled)                                                               |
 | Lockscreen             | slimlock (from slim display manager)                                                                 |
 | Sessions Locker        | [xautolock](https://wiki.archlinux.org/index.php/Session_lock#xautolock)                             |
 | Clipboard Manager      | parcellite, xclip                                                                                    |
@@ -19,6 +19,7 @@
 | Music Player           | audacious & spotify + [spicetify](https://github.com/khanhas/spicetify-cli)                          |
 | Video Player           | mpv                                                                                                  |
 | Graphic Editor         | gimp-2.10                                                                                            |
+| Document Viewer        | zathura                                                                                              |
 | CLI Music Player       | mpd, mpc, ncmpcpp                                                                                    |
 | CLI File Manager       | ranger                                                                                               |
 | CLI System Monitor     | htop                                                                                                 |
