@@ -67,6 +67,15 @@
 
 <br>
 
+### Mouse on notification
+| Key | Action |
+|---|---|
+| `Left Click` | Clear Current Notification |
+| `Right Click` | Clear All Current Notification |
+| `Middle Click` | Action (e.g: open links) |
+
+<br>
+
 ### Mouse on the desktop
 | Key | Action |
 |---|---|
@@ -83,11 +92,3 @@
 | `Left Click` | Focus and Raise Window |
 | `Right Click` | Show Window Menu |
 | `Middle Click` |  Switch Window |
-
-### Mouse on notification
-| Key | Action |
-|---|---|
-| `Left Click` | Clear Current Notification |
-| `Right Click` | Clear All Current Notification |
-| `Middle Click` | Action (e.g: open links) |
-
