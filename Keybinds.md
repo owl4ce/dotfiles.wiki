@@ -45,9 +45,23 @@
 | <kbd>Alt + Left Click (hold)</kbd> | Move Window |
 | <kbd>Alt + Right Click (hold)</kbd> | Resize Window |
 | <kbd>Alt + Scroll Up/Down</kbd> | Move Workspace Prev/Next |
+
+<br>
+
+### Notification
+|:---:|---|
 | <kbd>Ctrl + Escape</kbd> | Show Notification History |
 | <kbd>Ctrl + Space</kbd> | Clear Current Notification |
 | <kbd>Ctrl + Shift + Space</kbd> | Clear All Current Notification |
+
+<br>
+
+### Clipboard Manager - Parcellite
+|:---:|---|
+| <kbd>Ctrl + Alt + P</kbd> | Show Menu (same as right click on tray) |
+| <kbd>Ctrl + Alt + H</kbd> | Show History |
+| <kbd>Ctrl + Alt + X</kbd> | Show Persistent History |
+| <kbd>Ctrl + Alt + A</kbd> | Show Action |
 
 <br>
 
