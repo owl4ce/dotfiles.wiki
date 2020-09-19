@@ -49,6 +49,7 @@
 <br>
 
 ### Notification
+| Key | Action |
 |:---:|---|
 | <kbd>Ctrl + Escape</kbd> | Show Notification History |
 | <kbd>Ctrl + Space</kbd> | Clear Current Notification |
@@ -57,6 +58,7 @@
 <br>
 
 ### Clipboard Manager - Parcellite
+| Key | Action |
 |:---:|---|
 | <kbd>Ctrl + Alt + P</kbd> | Show Menu (same as right click on tray) |
 | <kbd>Ctrl + Alt + H</kbd> | Show History |
