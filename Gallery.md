@@ -20,4 +20,4 @@
 <br>
 
 ## ʀᴏꜰɪ ᴀᴘᴘꜱ  ˡᵃᵘⁿᶜʰᵉʳ  :rocket:
-![dual](https://i.ibb.co/NNjKCpG/ROFI-APPS.gif)
+![dual](https://i.ibb.co/Vp28wTt/ROFI-APPS.gif)
