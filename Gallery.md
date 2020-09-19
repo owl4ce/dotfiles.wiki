@@ -1,27 +1,18 @@
-## ᴍɪɴɪᴍᴀʟ ᴍᴏᴅᴇ  ᵇᵒᵗʰ ᵗʰᵉᵐᵉˢ  :art:
-![raining](https://i.ibb.co/zm9Yt1x/A.png)
-![flower](https://i.ibb.co/p3Sbb28/B.png)
+## ꜱʟɪᴍ  :partly_sunny:
+![all](https://i.ibb.co/8gQ6bzW/SLiM.gif)
 
 <br>
 
-## ᴇʏᴇᴄᴀɴᴅʏ ᴛʜᴇᴍᴇ  ᶜᵃˢᵗˡᵉ  :sunny:
-![castle](https://i.ibb.co/3TBnTxC/C.png)
-
-## ᴇʏᴇᴄᴀɴᴅʏ ᴛʜᴇᴍᴇ  ˢᵏʸ  :sunny:
-![sky](https://i.ibb.co/mX0dkq4/E.png)
-
+## ᴇʏᴇᴄᴀɴᴅʏ ᴛʜᴇᴍᴇ  :sunny:
+![1](https://i.ibb.co/19YGS1N/2020-09-18-231451-1366x768-scrot.png)
+![2]()
+![2]()
+![2]()
+![2]()
 <br>
 
-## ᴍᴇᴄʜᴀɴɪᴄᴀʟ ᴛʜᴇᴍᴇ  ᵖᶜ & ᵍᵃᵐᵉᵇᵒʸ  :new_moon:
-![pc-gameboy](https://i.ibb.co/ByPYw4z/D.png)
-
-## ᴍᴇᴄʜᴀɴɪᴄᴀʟ ᴛʜᴇᴍᴇ  ᵏᵉʸᵇᵒᵃʳᵈ  :new_moon:
+## ᴍᴇᴄʜᴀɴɪᴄᴀʟ ᴛʜᴇᴍᴇ  :new_moon:
 ![keyboard](https://i.ibb.co/8542N5g/F.png)
-
-<br>
-
-## ꜱʟɪᴍ  ᴮˡᵘᵉˢᵏʸ  :partly_sunny:
-![bluesky](https://i.ibb.co/42S8QXJ/slim-bluesky.png)
 
 <br>
 
