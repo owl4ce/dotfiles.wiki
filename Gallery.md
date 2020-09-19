@@ -14,7 +14,7 @@
 ## ᴍᴇᴄʜᴀɴɪᴄᴀʟ ᴛʜᴇᴍᴇ  :new_moon:
 ![1](https://i.ibb.co/1qbxpWz/2020-09-19-004404-1366x768-scrot.png)
 ![2](https://i.ibb.co/JnqBQD5/2020-09-19-002509-1366x768-scrot.png)
-![3](https://i.ibb.co/JnqBQD5/2020-09-19-002509-1366x768-scrot.png)
+![3](https://i.ibb.co/8sSwbVk/2020-09-19-095112-1366x768-scrot.png)
 ![4](https://i.ibb.co/rfCXmqt/2020-09-19-095646-1366x768-scrot.png)
 
 <br>
