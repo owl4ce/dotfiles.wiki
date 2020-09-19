@@ -1,6 +1,6 @@
 ### Keyboard
 | Key | Action |
-|---|---|
+|:---:|---|
 | <kbd>Brightness Up</kbd> | Brightness Up 5% |
 | <kbd>Brightness Down</kbd> | Brightness Down 5% |
 | <kbd>Audio Raise Volume</kbd> | Volume Up 5% |
@@ -53,7 +53,7 @@
 
 ### URxvt Term (required: xclip & extensions <u>~/.urxvt/ext/</u>)
 | Key | Action |
-|---|---|
+|:---:|---|
 | <kbd>Ctrl + Shift + T</kbd> | New Tab |
 | <kbd>Ctrl + Shift + R</kbd> | Rename Current Tab |
 | <kbd>Ctrl + Shift + W</kbd> | Close Current Tab |
@@ -69,7 +69,7 @@
 
 ### Mouse on notification
 | Key | Action |
-|---|---|
+|:---:|---|
 | `Left Click` | Clear Current Notification |
 | `Right Click` | Clear All Current Notification |
 | `Middle Click` | Action (e.g: open links) |
@@ -78,7 +78,7 @@
 
 ### Mouse on the desktop
 | Key | Action |
-|---|---|
+|:---:|---|
 | `Right Click` | Show Desktop Menu |
 | `Middle Click` | Show Desktop Workspace |
 | `Scroll Up/Down` | Move Workspace Prev/Next |
@@ -87,7 +87,7 @@
 
 ### Mouse on window titlebar
 | Key | Action |
-|---|---|
+|:---:|---|
 | `Hover` | Focus and Raise Window |
 | `Left Click` | Focus and Raise Window |
 | `Right Click` | Show Window Menu |
