@@ -37,7 +37,7 @@
 | <kbd>Super + X</kbd> | Toggle Maximize Window |
 | <kbd>Super + Z</kbd> | Toggle Iconify (minimize focused Window) |
 | <kbd>Super + D</kbd> | Toggle Desktop |
-| <kbd>Super + M</kbd> | Open Music Menu |
+| <kbd>Super + M</kbd> | Open Music Controller Menu |
 | <kbd>Alt + Space</kbd> | Show Window Menu |
 | <kbd>Alt + Tab</kbd> | Switch Next App |
 | <kbd>Alt + Shift + Tab</kbd> | Switch Previous App |
