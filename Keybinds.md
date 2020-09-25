@@ -6,10 +6,10 @@
 | <kbd>Audio Raise Volume</kbd> | Volume Up 5% |
 | <kbd>Audio Lower Volume</kbd> | Volume Down 5% |
 | <kbd>Audio Mute</kbd> | Volume Toggle (mute) |
-| <kbd>Audio Stop</kbd> | MPD Stop |
-| <kbd>Audio Play</kbd> | MPD Toggle (play/pause) |
-| <kbd>Audio Prev</kbd> | MPD Previous Song |
-| <kbd>Audio Next</kbd> | MPD Next Song |
+| <kbd>Audio Stop</kbd> | Music Stop |
+| <kbd>Audio Play</kbd> | Music Toggle (play/pause) |
+| <kbd>Audio Prev</kbd> | Music Previous Song |
+| <kbd>Audio Next</kbd> | Music Next Song |
 | <kbd>Print Screen</kbd> | Screenshot Now |
 | <kbd>Super + Left</kbd> | Move Focus Window to Left |
 | <kbd>Super + Up</kbd> | Move Focus Window to Up |
