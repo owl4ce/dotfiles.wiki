@@ -1,4 +1,3 @@
-### Keyboard
 | Key | Action |
 |:---:|---|
 | <kbd>Brightness Up</kbd> | Brightness Up 5% |
