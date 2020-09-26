@@ -67,6 +67,7 @@
 
 ### URxvt
 > Required: xclip & extensions <u>~/.urxvt/ext/</u>
+
 | Key | Action |
 |:---:|---|
 | <kbd>Ctrl + Shift + T</kbd> | New Tab |
@@ -84,6 +85,8 @@
 
 ### Ncmpcpp
 Please refer to [here](https://pkgbuild.com/~jelle/ncmpcpp/).
+
+<br>
 
 ### Mouse on notification
 | Key | Action |
