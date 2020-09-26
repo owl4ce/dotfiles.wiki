@@ -16,7 +16,7 @@
 | Screenshot App         | scrot                                                                                                |
 | Web Browser            | google-chrome-stable                                                                                 |
 | Image Viewer           | viewnior                                                                                             |
-| Music Player           | audacious, spotify + playerctl                                                                       |
+| Music Player           | spotify + playerctl (controller)                                                                     |
 | Video Player           | mpv                                                                                                  |
 | Graphic Editor         | gimp-2.10                                                                                            |
 | Document Viewer        | zathura                                                                                              |
