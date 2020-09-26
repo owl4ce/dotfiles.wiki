@@ -65,7 +65,8 @@
 
 <br>
 
-### URxvt Term (required: xclip & extensions <u>~/.urxvt/ext/</u>)
+### URxvt
+> Required: xclip & extensions <u>~/.urxvt/ext/</u>
 | Key | Action |
 |:---:|---|
 | <kbd>Ctrl + Shift + T</kbd> | New Tab |
@@ -80,6 +81,9 @@
 | <kbd>Alt + S</kbd> | Find Text |
 
 <br>
+
+### Ncmpcpp
+Please refer to [here](https://pkgbuild.com/~jelle/ncmpcpp/).
 
 ### Mouse on notification
 | Key | Action |
