@@ -16,7 +16,7 @@
 | Screenshot App         | scrot                                                                                                |
 | Web Browser            | google-chrome-stable                                                                                 |
 | Image Viewer           | viewnior                                                                                             |
-| Music Player           | spotify + playerctl (controller)                                                                     |
+| Music Player           | [spotify](https://www.spotify.com/us/download/linux/) + [playerctl](https://github.com/altdesktop/playerctl) (controller) |
 | Video Player           | mpv                                                                                                  |
 | Graphic Editor         | gimp-2.10                                                                                            |
 | Document Viewer        | zathura                                                                                              |
