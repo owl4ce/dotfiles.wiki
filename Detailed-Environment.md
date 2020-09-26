@@ -3,7 +3,7 @@
 | Audio Volume Control   | amixer, pavucontrol                                                                                  |
 | Brightness Handler     | [brightnessctl](https://github.com/Hummer12007/brightnessctl)                                        |
 | Wallpaper Setter       | nitrogen                                                                                             |
-| Power Manager          | xfce4-power-manager (default disabled)                                                               |
+| Power Manager          | xfce4-power-manager ([default disabled](https://github.com/owl4ce/dotfiles/blob/master/.config/openbox/autostart))                                                               |
 | Lockscreen             | slimlock (from slim display manager)                                                                 |
 | Sessions Locker        | [xautolock](https://wiki.archlinux.org/index.php/Session_lock#xautolock)                             |
 | Clipboard Manager      | parcellite, xclip                                                                                    |
