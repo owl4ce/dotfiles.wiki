@@ -1,4 +1,4 @@
-## :octocat: [Have you seen some of it?](https://github.com/owl4ce/dotfiles#octocat-hi-there-thanks-for-visiting-)
+### :octocat: [Have you seen some of it?](https://github.com/owl4ce/dotfiles#octocat-hi-there-thanks-for-visiting-)
 
 | Items                  | Values                                                                                               |
 |------------------------|------------------------------------------------------------------------------------------------------|
