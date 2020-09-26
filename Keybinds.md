@@ -28,7 +28,7 @@
 | <kbd>Super + F12</kbd> | networkmanager_dmenu |
 | <kbd>Super + Page Up</kbd> | Brightness Menu |
 | <kbd>Super + Page Down</kbd> | Volume Menu |
-| <kbd>Super + Shift + E</kbd> | Logout Menu |
+| <kbd>Super + Shift + E</kbd> | Power Menu |
 | <kbd>Super + Shift + R</kbd> | Window Manager Restart/Reconfigure |
 | <kbd>Super + Print</kbd> | Screenshot Menu |
 | <kbd>Super + Space</kbd> | Show Desktop Menu |
