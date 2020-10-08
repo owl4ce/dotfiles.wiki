@@ -8,8 +8,9 @@
 ![2](https://i.ibb.co/dfgyhZT/2020-10-08-190912-1366x768-scrot.png)
 ![3](https://i.ibb.co/LdrkVkP/2020-09-19-020755-1366x768-scrot.png)
 ![4](https://i.ibb.co/L0dMPYJ/2020-10-08-153700-1366x768-scrot.png)
-![5](https://i.ibb.co/bXt26D2/2020-09-19-100449-1366x768-scrot.png)
-![6](https://i.ibb.co/Y8BP5Dg/2020-09-19-095937-1366x768-scrot.png)
+![5](https://i.ibb.co/fnFPPzd/2020-10-08-200716-1366x768-scrot.png)
+![6](https://i.ibb.co/bXt26D2/2020-09-19-100449-1366x768-scrot.png)
+
 
 <br>
 
@@ -18,8 +19,8 @@
 ![2](https://i.ibb.co/JvNwDB5/2020-10-08-190512-1366x768-scrot.png)
 ![3](https://i.ibb.co/JnqBQD5/2020-09-19-002509-1366x768-scrot.png)
 ![4](https://i.ibb.co/5TYZQSD/2020-10-08-160100-1366x768-scrot.png)
-![5](https://i.ibb.co/8sSwbVk/2020-09-19-095112-1366x768-scrot.png)
-![6](https://i.ibb.co/rfCXmqt/2020-09-19-095646-1366x768-scrot.png)
+![5](https://i.ibb.co/FVWQnmL/2020-10-08-200952-1366x768-scrot.png)
+![6](https://i.ibb.co/8sSwbVk/2020-09-19-095112-1366x768-scrot.png)
 
 <br>
 
