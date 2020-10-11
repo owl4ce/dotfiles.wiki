@@ -28,4 +28,4 @@
 ![dual](https://i.ibb.co/4dLH981/ROFI-APPS.gif)
 
 ## ᴄᴜꜱᴛᴏᴍ <img alt="img" align="right" width="4%" src="https://camo.githubusercontent.com/55d5206d325867bf33b32b1e19b26f4cee8d9e29/68747470733a2f2f6769746875622e6769746875626173736574732e636f6d2f696d616765732f69636f6e732f656d6f6a692f756e69636f64652f31663361382e706e67"/>
-[![hne](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/072e191f-a0a5-4be2-bc7a-55eb140b254f/de6pr3e-d045c8c9-ff0f-4baf-8f71-17d47c95a61e.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOiIsImlzcyI6InVybjphcHA6Iiwib2JqIjpbW3sicGF0aCI6IlwvZlwvMDcyZTE5MWYtYTBhNS00YmUyLWJjN2EtNTVlYjE0MGIyNTRmXC9kZTZwcjNlLWQwNDVjOGM5LWZmMGYtNGJhZi04ZjcxLTE3ZDQ3Yzk1YTYxZS5wbmcifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdfQ.W-IbqaKLGAT0nvEQ1dcJcdrfXm6uxcMVDCzaw7XUGzg)](https://www.deviantart.com/owl4ce/art/Eden-of-the-East-857805674)
+[![hne](https://i.redd.it/zqmgs22kajs51.png)](https://www.deviantart.com/owl4ce/art/Eden-of-the-East-857805674)
