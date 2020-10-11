@@ -25,4 +25,4 @@
 <br>
 
 ## ʀᴏꜰɪ ᴀᴘᴘꜱ <img alt="img" align="right" width="4%" src="https://camo.githubusercontent.com/af0c86c80e5665a71c8bea6b25738668c96f48c8/68747470733a2f2f6769746875622e6769746875626173736574732e636f6d2f696d616765732f69636f6e732f656d6f6a692f756e69636f64652f31663638302e706e67"/>
-![dual](https://i.ibb.co/Vp28wTt/ROFI-APPS.gif)
+![dual](https://i.ibb.co/4dLH981/ROFI-APPS.gif)
