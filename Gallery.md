@@ -28,4 +28,4 @@
 ![dual](https://i.ibb.co/4dLH981/ROFI-APPS.gif)
 
 ## ᴄᴜꜱᴛᴏᴍ <img alt="img" align="right" width="4%" src="https://camo.githubusercontent.com/55d5206d325867bf33b32b1e19b26f4cee8d9e29/68747470733a2f2f6769746875622e6769746875626173736574732e636f6d2f696d616765732f69636f6e732f656d6f6a692f756e69636f64652f31663361382e706e67"/>
-[![hne](https://i.redd.it/zqmgs22kajs51.png)](https://www.deviantart.com/owl4ce/art/Eden-of-the-East-857805674)
+<!--[![alt](source)](href)-->
