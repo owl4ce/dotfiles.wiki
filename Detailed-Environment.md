@@ -9,11 +9,11 @@
 | Lockscreen             | slimlock (from slim display manager)                                                                 |
 | Sessions Locker        | [xautolock](https://wiki.archlinux.org/index.php/Session_lock#xautolock)                             |
 | Clipboard Manager      | parcellite, xclip                                                                                    |
-| Calendar Pop-up        | gsimplecal (for pop-up from tint2)                                                                   |
+| Calendar Pop-up        | gsimplecal (pop-up from tint2)                                                                   |
 | Authentication Agent   | [lxpolkit](https://wiki.archlinux.org/index.php/Polkit)                                              |
 | Network Manager        | NetworkManager + [networkmanager_dmenu](https://github.com/firecat53/networkmanager-dmenu)           |
 | QT Themer              | qt5ct, qt5-styleplugins (adapted to the GTK Theme: maybe buggy)                                      |
-| GTK Themer             | lxappearance, [xsettingsd](https://github.com/derat/xsettingsd) (GTK+ live reload)                   |
+| GTK Themer             | lxappearance, [xsettingsd](https://github.com/derat/xsettingsd) (gtk+ live reload)                   |
 | Audio Visualizer       | [cava](https://github.com/karlstav/cava)                                                             |
 | Screenshot App         | scrot                                                                                                |
 | Web Browser            | google-chrome-stable                                                                                 |
