@@ -82,7 +82,7 @@
 | <kbd>Ctrl + +</kbd> | Increase Font Size |
 | <kbd>Ctrl + -</kbd> | Decrease Font Size |
 | <kbd>Ctrl + =</kbd> | Reset Font Size |
-| <kbd>Ctrl + ?</kbd> | Show font Size Info |
+| <kbd>Ctrl + ?</kbd> | Show Font Information |
 
 <br>
 
