@@ -79,7 +79,10 @@
 | <kbd>Ctrl + Shift + Page Down</kbd> | Move Current Tab to Previous |
 | <kbd>Alt + C</kbd> | Copy Selected Text |
 | <kbd>Alt + V</kbd> | Paste Copied Text |
-| <kbd>Alt + S</kbd> | Find Text |
+| <kbd>Ctrl + +</kbd> | Increase Font Size |
+| <kbd>Ctrl + -</kbd> | Decrease Font Size |
+| <kbd>Ctrl + =</kbd> | Reset Font Size |
+| <kbd>Ctrl + ?</kbd> | Show font Size Info |
 
 <br>
 
