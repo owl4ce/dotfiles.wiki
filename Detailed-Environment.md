@@ -15,7 +15,6 @@
 | QT Themer              | qt5ct, qt5-styleplugins (adapted to the GTK Theme: maybe buggy)                                      |
 | GTK Themer             | lxappearance, [xsettingsd](https://github.com/derat/xsettingsd) (gtk+ live reload)                   |
 | Screenshot App         | scrot                                                                                                |
-| Web Browser            | [ungoogled-chromium](https://github.com/Eloston/ungoogled-chromium)                                  |
 | Image Viewer           | viewnior                                                                                             |
 | Music Player           | [spotify](https://www.spotify.com/us/download/linux/) + [playerctl](https://github.com/altdesktop/playerctl) (controller) |
 | Video Player           | mpv                                                                                                  |
