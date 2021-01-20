@@ -68,6 +68,7 @@
 ### URxvt
 | Key | Action |
 |:---:|---|
+| **<u>TAB</u>** | |
 | <kbd>Ctrl + Shift + T</kbd> | New Tab |
 | <kbd>Ctrl + Shift + R</kbd> | Rename Current Tab |
 | <kbd>Ctrl + Shift + W</kbd> | Close Current Tab |
@@ -75,8 +76,15 @@
 | <kbd>Ctrl + Page Down</kbd> | Jump Previous Tab |
 | <kbd>Ctrl + Shift + Page Up</kbd> | Move Current Tab to Next |
 | <kbd>Ctrl + Shift + Page Down</kbd> | Move Current Tab to Previous |
+| **<u>COPY-PASTE</u>** | |
 | <kbd>Alt + C</kbd> | Copy Selected Text |
 | <kbd>Alt + V</kbd> | Paste Copied Text |
+| **<u>URL</u>** | |
+| <kbd>Alt + U</kbd> | Activate URL Select |
+| <kbd>Left/Up/Right/Down</kbd> | Select URL |
+| <kbd>Enter</kbd> | Open Selected URL |
+| <kbd>Escape</kbd> | Deactivate URL Select |
+| **<u>FONT</u>** | |
 | <kbd>Ctrl + +</kbd> | Increase Font Size |
 | <kbd>Ctrl + -</kbd> | Decrease Font Size |
 | <kbd>Ctrl + =</kbd> | Reset Font Size |
