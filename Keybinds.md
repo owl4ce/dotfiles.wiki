@@ -1,3 +1,5 @@
+> What is [<kbd>Super</kbd>](https://en.wikipedia.org/wiki/Super_key_(keyboard_button)) key?
+
 | Key | Action |
 |:---:|---|
 | <kbd>Brightness Up</kbd> | Brightness Up 5% |
