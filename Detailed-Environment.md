@@ -1,5 +1,4 @@
-### :octocat: Have you seen [some](https://github.com/owl4ce/dotfiles#octocat-hi-there-thanks-for-visiting-) of it?
-<img alt="" align="right" width="100px" src="https://github.com/owl4ce.png"/>
+### :octocat: Have you seen [some](https://github.com/owl4ce/dotfiles#octocat-hi-there-thanks-for-visiting-) of it? <img alt="" align="right" width="175px" src="https://github.com/owl4ce.png"/>
 
 > Some of this is already in the package manager
 
