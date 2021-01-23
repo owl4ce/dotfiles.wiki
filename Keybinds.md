@@ -106,25 +106,25 @@ Please refer to [here](https://mpv.io/manual/master/).
 ### Mouse on notification
 | Key | Action |
 |:---:|---|
-| `Left Click` | Clear Current Notification |
-| `Right Click` | Clear All Current Notification |
-| `Middle Click` | Action (e.g: open links) |
+| <kbd>`Left Click`</kbd> | Clear Current Notification |
+| <kbd>`Right Click`</kbd> | Clear All Current Notification |
+| <kbd>`Middle Click`</kbd> | Action (e.g: open links) |
 
 <br>
 
 ### Mouse on the desktop
 | Key | Action |
 |:---:|---|
-| `Right Click` | Show Desktop Menu |
-| `Middle Click` | Show Desktop Workspace |
-| `Scroll Up/Down` | Move Workspace Prev/Next |
+| <kbd>`Right Click`</kbd> | Show Desktop Menu |
+| <kbd>`Middle Click`</kbd> | Show Desktop Workspace |
+| <kbd>`Scroll Up/Down`</kbd> | Move Workspace Prev/Next |
 
 <br>
 
 ### Mouse on window titlebar
 | Key | Action |
 |:---:|---|
-| `Hover` | Focus and Raise Window |
-| `Left Click` | Focus and Raise Window |
-| `Right Click` | Show Window Menu |
-| `Middle Click` |  Switch Window |
+| <kbd>`Hover`</kbd> | Focus and Raise Window |
+| <kbd>`Left Click`</kbd> | Focus and Raise Window |
+| <kbd>`Right Click`</kbd> | Show Window Menu |
+| <kbd>`Middle Click`</kbd> |  Switch Window |
