@@ -40,9 +40,10 @@
 | <kbd>Alt + Space</kbd> | Show Window Menu |
 | <kbd>Alt + Tab</kbd> | Switch Next App |
 | <kbd>Alt + Shift + Tab</kbd> | Switch Previous App |
-| <kbd>Alt + Left Click (hold)</kbd> | Move Window |
-| <kbd>Alt + Right Click (hold)</kbd> | Resize Window |
-| <kbd>Alt + Scroll Up/Down</kbd> | Move Workspace Prev/Next |
+| **<u>COMBO</u>** | |
+| <kbd>Super + `Left Click (hold)`</kbd> | Move Window |
+| <kbd>Super + `Right Click (hold)`</kbd> | Resize Window |
+| <kbd>Super + `Scroll Up/Down`</kbd> | Move Workspace Prev/Next |
 
 <br>
 
