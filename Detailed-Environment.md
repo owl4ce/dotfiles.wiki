@@ -1,4 +1,5 @@
 ### :octocat: Have you seen [some](https://github.com/owl4ce/dotfiles#octocat-hi-there-thanks-for-visiting-) of it?
+<img alt="" align="right" width="100px" src="https://github.com/owl4ce.png"/>
 
 > Some of this is already in the package manager
 
@@ -24,5 +25,3 @@
 | **CLI Music Player**         | `mpd` `mpc` [`ncmpcpp`](https://github.com/ncmpcpp/ncmpcpp)                                            |
 | **CLI System Monitor**       | `htop`                                                                                                 |
 | **CLI System Information**   | [`neofetch`](https://github.com/dylanaraps/neofetch)                                                   |
-
-<p align="center"><img alt="" align="right" width="175px" src="https://github.com/owl4ce.png"/></p>
