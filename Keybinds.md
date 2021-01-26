@@ -2,18 +2,18 @@
 
 | Key | Action |
 |:---:|---|
-| <kbd>Brightness Up</kbd> | Brightness Up 5% |
-| <kbd>Brightness Down</kbd> | Brightness Down 5% |
-| <kbd>Audio Raise Volume</kbd> | Volume Up 5% |
-| <kbd>Audio Lower Volume</kbd> | Volume Down 5% |
+| <kbd>Brightness Up</kbd> | Brightness Up |
+| <kbd>Brightness Down</kbd> | Brightness Down |
+| <kbd>Audio Raise Volume</kbd> | Volume Up |
+| <kbd>Audio Lower Volume</kbd> | Volume Down |
 | <kbd>Audio Mute</kbd> | Volume Toggle (mute) |
-| <kbd>Audio Stop</kbd> | Music Stop |
-| <kbd>Audio Play</kbd> | Music Toggle (play/pause) |
-| <kbd>Audio Prev</kbd> | Music Previous Song |
-| <kbd>Audio Next</kbd> | Music Next Song |
+| <kbd>Media Stop</kbd> | Music Stop |
+| <kbd>Media Play</kbd> | Music Toggle (play/pause) |
+| <kbd>Media Prev</kbd> | Previous Song |
+| <kbd>Media Next</kbd> | Next Song |
 | <kbd>Print Screen</kbd> | Screenshot Now |
-| <kbd>Super + Left</kbd> | Move Focus Window to Left |
-| <kbd>Super + Up</kbd> | Move Focus Window to Up |
+| <kbd>Super + Left</kbd> | Move Window Focus to Left |
+| <kbd>Super + Up</kbd> | Move Window Focus to Up |
 | <kbd>Super + Right</kbd> | Move Window Focus to Right |
 | <kbd>Super + Down</kbd> | Move Window Focus to Down |
 | <kbd>Super + Shift + Left</kbd> | Move Focused Window to Left |
@@ -31,7 +31,7 @@
 | <kbd>Super + Page Up</kbd> | Brightness Menu |
 | <kbd>Super + Page Down</kbd> | Volume Menu |
 | <kbd>Super + Shift + E</kbd> | Power Menu |
-| <kbd>Super + Shift + R</kbd> | Window Manager Restart/Reconfigure |
+| <kbd>Super + Shift + R</kbd> | Restart/Reconfigure Openbox |
 | <kbd>Super + Print</kbd> | Screenshot Menu |
 | <kbd>Super + Space</kbd> | Show Desktop Menu |
 | <kbd>Super + T</kbd> | Toggle Window Decorations (titlebar,etc) |
