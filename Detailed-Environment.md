@@ -14,7 +14,7 @@
 | **Calendar Pop-up** <u>tint2</u> | [`gsimplecal`](https://github.com/dmedvinsky/gsimplecal)                                               |
 | **Authentication Agent**     | [`lxpolkit`](https://wiki.archlinux.org/index.php/Polkit)                                              |
 | **Network Manager**          | `NetworkManager` [`networkmanager_dmenu`](https://github.com/firecat53/networkmanager-dmenu)      |
-| **QT Themer**                | `qt5-styleplugins`                                                                             |
+| **QT Themer** <u>gtk2</u>    | `qt5-styleplugins`                                                                             |
 | **GTK Themer** <u>live reload</u> | `lxappearance` [`xsettingsd`](https://github.com/derat/xsettingsd)                   |
 | **Screenshot App**           | `scrot`                                                                                                |
 | **Image Viewer**             | `viewnior`                                                                                             |
