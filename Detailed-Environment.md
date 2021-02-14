@@ -23,5 +23,5 @@
 | **Graphic Editor**           | `gimp-2.10`                                                                                            |
 | **CLI Music Player**         | `mpd` `mpc` [`ncmpcpp`](https://github.com/ncmpcpp/ncmpcpp)                                            |
 | **CLI System Monitor**       | `htop`                                                                                                 |
-| **CLI System Information**   | [`neofetch`](https://github.com/dylanaraps/neofetch)                                                   |
+| **CLI System Information**   | [`neofetch`](https://github.com/dylanaraps/neofetch) `w3m`                                             |
 | **Network Connection Info**  | `iproute2` [`wireless-tools`](https://github.com/HewlettPackard/wireless-tools)
