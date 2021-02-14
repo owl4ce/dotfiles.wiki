@@ -4,7 +4,7 @@
 
 | Items                        | Values                                                                                                 |
 |------------------------------|--------------------------------------------------------------------------------------------------------|
-| **Audio Volume Control**     | `amixer` `pavucontrol`                                                                                 |
+| **Audio Volume Control**     | `alsa-utils` `pavucontrol`                                                                             |
 | **Brightness Handler**       | [`brightnessctl`](https://github.com/Hummer12007/brightnessctl)                                        |
 | **Wallpaper Setter**         | `nitrogen`                                                                                             |
 | **Power Manager**            | `xfce4-power-manager`                                                                                  |
