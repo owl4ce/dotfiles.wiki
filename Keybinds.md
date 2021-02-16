@@ -34,7 +34,7 @@
 | <kbd>Super + Shift + R</kbd> | Restart/Reconfigure Openbox |
 | <kbd>Super + Print</kbd> | Screenshot Menu |
 | <kbd>Super + Space</kbd> | Show Desktop Menu |
-| <kbd>Super + T</kbd> | Toggle Window Decorations (titlebar,etc) |
+| <kbd>Super + T</kbd> | Toggle Window Decorations (titlebar, borders, etc.) |
 | <kbd>Super + X</kbd> | Toggle Maximize Window |
 | <kbd>Super + Z</kbd> | Toggle Iconify (minimize focused Window) |
 | <kbd>Super + D</kbd> | Toggle Desktop |
