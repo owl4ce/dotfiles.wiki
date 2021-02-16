@@ -1,4 +1,5 @@
-> What is [<kbd>Super</kbd>](https://en.wikipedia.org/wiki/Super_key_(keyboard_button)) key?
+> What is [<kbd>Super</kbd>](https://en.wikipedia.org/wiki/Super_key_(keyboard_button)) key?  
+> Also [<kbd>Media Control</kbd>](https://en.wikipedia.org/wiki/Media_control_symbols)
 
 | Key | Action |
 |:---:|---|
