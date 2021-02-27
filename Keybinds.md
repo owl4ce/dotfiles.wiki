@@ -10,8 +10,8 @@
 | <kbd>Super</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>Up</kbd> | Move Focused Window to Up Side |
 | <kbd>Super</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>Right</kbd> | Move Focused Window to Right Side |
 | <kbd>Super</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>Down</kbd> | Move Focused Window to Down Side |
-| <kbd>Super</kbd> ➜ <kbd>1</kbd>/<kbd>2</kbd>/<kbd>3</kbd>/<kbd>4</kbd>/<kbd>5</kbd>/<kbd>6</kbd>/<kbd>7</kbd>/<kbd>8</kbd> | Move to Workspace number ... |
-| <kbd>Super</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>1</kbd>/<kbd>2</kbd>/<kbd>3</kbd>/<kbd>4</kbd>/<kbd>5</kbd>/<kbd>6</kbd>/<kbd>7</kbd>/<kbd>8</kbd> | Move Focused Window to Workspace number ... |
+| <kbd>Super</kbd> ➜ <kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd> / <kbd>4</kbd> / <kbd>5</kbd> / <kbd>6</kbd> / <kbd>7</kbd> / <kbd>8</kbd> | Move to Workspace number ... |
+| <kbd>Super</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>1</kbd> / <kbd>2</kbd> / <kbd>3</kbd> / <kbd>4</kbd> / <kbd>5</kbd> / <kbd>6</kbd> / <kbd>7</kbd> / <kbd>8</kbd>  | Move Focused Window to Workspace number ... |
 | <kbd>Super</kbd> ➜ <kbd>F12</kbd> | networkmanager_dmenu |
 | <kbd>Super</kbd> ➜ <kbd>Page Up</kbd> | Brightness Menu |
 | <kbd>Super</kbd> ➜ <kbd>Page Down</kbd> | Volume Menu |
