@@ -1,7 +1,39 @@
-> What is [<kbd>Super</kbd>](https://en.wikipedia.org/wiki/Super_key_(keyboard_button)) key? Also [<kbd>Media Control</kbd>](https://en.wikipedia.org/wiki/Media_control_symbols)
+> What is [<kbd>SUPER</kbd>](https://en.wikipedia.org/wiki/Super_key_(keyboard_button)) key? Also [<kbd>MEDIA CONTROL</kbd>](https://en.wikipedia.org/wiki/Media_control_symbols) ?
 
 | Key | Action |
 |:---:|---|
+| <kbd>Super + Left</kbd> | Move Window Focus to Left |
+| <kbd>Super + Up</kbd> | Move Window Focus to Up |
+| <kbd>Super + Right</kbd> | Move Window Focus to Right |
+| <kbd>Super + Down</kbd> | Move Window Focus to Down |
+| <kbd>Super + Shift + Left</kbd> | Move Focused Window to Left Side |
+| <kbd>Super + Shift + Up</kbd> | Move Focused Window to Up Side |
+| <kbd>Super + Shift + Right</kbd> | Move Focused Window to Right Side |
+| <kbd>Super + Shift + Down</kbd> | Move Focused Window to Down Side |
+| <kbd>Super + 1/2/3/4/5/6/7/8</kbd> | Move to Workspace number ... |
+| <kbd>Super + Shift + 1/2/3/4/5/6/7/8</kbd> | Move Focused Window to Workspace number ... |
+| <kbd>Super + F12</kbd> | networkmanager_dmenu |
+| <kbd>Super + Page Up</kbd> | Brightness Menu |
+| <kbd>Super + Page Down</kbd> | Volume Menu |
+| <kbd>Super + Shift + E</kbd> | Power Menu |
+| <kbd>Super + Shift + R</kbd> | Restart/Reconfigure Openbox |
+| <kbd>Print Screen</kbd> | Screenshot Now |
+| <kbd>Super + Print</kbd> | Screenshot Menu |
+| <kbd>Super + Enter</kbd> | Open Terminal |
+| <kbd>Super + Space</kbd> | Show Desktop Menu |
+| <kbd>Super + C</kbd> | Close Window |
+| <kbd>Super + D</kbd> | Toggle Desktop |
+| <kbd>Super + F</kbd> | Toggle Fullscreen |
+| <kbd>Super + L</kbd> | Lockscreen |
+| <kbd>Super + M</kbd> | Music Controller Menu (mpd/spotify) |
+| <kbd>Super + R</kbd> | Launch Apps/Run |
+| <kbd>Super + T</kbd> | Toggle Window Decorations (titlebar, borders, etc.) |
+| <kbd>Super + X</kbd> | Toggle Maximize Window |
+| <kbd>Super + Z</kbd> | Toggle Iconify (minimize focused Window) |
+| <kbd>Alt + Space</kbd> | Show Window Menu |
+| <kbd>Alt + Tab</kbd> | Switch Next App |
+| <kbd>Alt + Shift + Tab</kbd> | Switch Previous App |
+| **<u>MEDIA CONTROL</u>** | |
 | <kbd>Brightness Up</kbd> | Brightness Up |
 | <kbd>Brightness Down</kbd> | Brightness Down |
 | <kbd>Audio Raise Volume</kbd> | Volume Up |
@@ -11,37 +43,6 @@
 | <kbd>Media Play</kbd> | Music Toggle (play/pause) |
 | <kbd>Media Prev</kbd> | Previous Song |
 | <kbd>Media Next</kbd> | Next Song |
-| <kbd>Print Screen</kbd> | Screenshot Now |
-| <kbd>Super + Left</kbd> | Move Window Focus to Left |
-| <kbd>Super + Up</kbd> | Move Window Focus to Up |
-| <kbd>Super + Right</kbd> | Move Window Focus to Right |
-| <kbd>Super + Down</kbd> | Move Window Focus to Down |
-| <kbd>Super + Shift + Left</kbd> | Move Focused Window to Left |
-| <kbd>Super + Shift + Up</kbd> | Move Focused Window to Up |
-| <kbd>Super + Shift + Right</kbd> | Move Focused Window to Right |
-| <kbd>Super + Shift + Down</kbd> | Move Focused Window to Down |
-| <kbd>Super + 1/2/3/4/5/6/7/8</kbd> | Move to Workspace number ... |
-| <kbd>Super + Shift + 1/2/3/4/5/6/7/8</kbd> | Move Focused Window to Workspace number ... |
-| <kbd>Super + Enter</kbd> | Open Terminal |
-| <kbd>Super + C</kbd> | Close Window |
-| <kbd>Super + F</kbd> | Toggle Fullscreen |
-| <kbd>Super + L</kbd> | Lockscreen |
-| <kbd>Super + R</kbd> | Launch Apps/Run |
-| <kbd>Super + F12</kbd> | networkmanager_dmenu |
-| <kbd>Super + Page Up</kbd> | Brightness Menu |
-| <kbd>Super + Page Down</kbd> | Volume Menu |
-| <kbd>Super + Shift + E</kbd> | Power Menu |
-| <kbd>Super + Shift + R</kbd> | Restart/Reconfigure Openbox |
-| <kbd>Super + Print</kbd> | Screenshot Menu |
-| <kbd>Super + Space</kbd> | Show Desktop Menu |
-| <kbd>Super + T</kbd> | Toggle Window Decorations (titlebar, borders, etc.) |
-| <kbd>Super + X</kbd> | Toggle Maximize Window |
-| <kbd>Super + Z</kbd> | Toggle Iconify (minimize focused Window) |
-| <kbd>Super + D</kbd> | Toggle Desktop |
-| <kbd>Super + M</kbd> | Music Controller Menu (mpd/spotify) |
-| <kbd>Alt + Space</kbd> | Show Window Menu |
-| <kbd>Alt + Tab</kbd> | Switch Next App |
-| <kbd>Alt + Shift + Tab</kbd> | Switch Previous App |
 | **<u>COMBO</u>** | |
 | <kbd>Super + `Left Click (hold)`</kbd> | Move Window |
 | <kbd>Super + `Right Click (hold)`</kbd> | Resize Window |
