@@ -85,7 +85,7 @@
 | <kbd>Alt</kbd> ➜ <kbd>V</kbd> | Paste Copied Text |
 | **<u>URL</u>** | |
 | <kbd>Alt</kbd> ➜ <kbd>U</kbd> | Activate URL Select |
-| <kbd>Left/Up/Right/Down</kbd> | Select URL |
+| <kbd>Left</kbd> / <kbd>Up</kbd> / <kbd>Right</kbd> / <kbd>Down</kbd> | Select URL |
 | <kbd>Enter</kbd> | Open Selected URL |
 | <kbd>Escape</kbd> | Deactivate URL Select |
 | **<u>FONT</u>** | |
