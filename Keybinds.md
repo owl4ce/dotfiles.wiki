@@ -2,37 +2,37 @@
 
 | Key | Action |
 |:---:|---|
-| <kbd>Super + Left</kbd> | Move Window Focus to Left |
-| <kbd>Super + Up</kbd> | Move Window Focus to Up |
-| <kbd>Super + Right</kbd> | Move Window Focus to Right |
-| <kbd>Super + Down</kbd> | Move Window Focus to Down |
-| <kbd>Super + Shift + Left</kbd> | Move Focused Window to Left Side |
-| <kbd>Super + Shift + Up</kbd> | Move Focused Window to Up Side |
-| <kbd>Super + Shift + Right</kbd> | Move Focused Window to Right Side |
-| <kbd>Super + Shift + Down</kbd> | Move Focused Window to Down Side |
-| <kbd>Super + 1/2/3/4/5/6/7/8</kbd> | Move to Workspace number ... |
-| <kbd>Super + Shift + 1/2/3/4/5/6/7/8</kbd> | Move Focused Window to Workspace number ... |
-| <kbd>Super + F12</kbd> | networkmanager_dmenu |
-| <kbd>Super + Page Up</kbd> | Brightness Menu |
-| <kbd>Super + Page Down</kbd> | Volume Menu |
-| <kbd>Super + Shift + E</kbd> | Power Menu |
-| <kbd>Super + Shift + R</kbd> | Restart/Reconfigure Openbox |
+| <kbd>Super</kbd> ➜ <kbd>Left</kbd> | Move Window Focus to Left |
+| <kbd>Super</kbd> ➜ <kbd>Up</kbd> | Move Window Focus to Up |
+| <kbd>Super</kbd> ➜ <kbd>Right</kbd> | Move Window Focus to Right |
+| <kbd>Super</kbd> ➜ <kbd>Down</kbd> | Move Window Focus to Down |
+| <kbd>Super</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>Left</kbd> | Move Focused Window to Left Side |
+| <kbd>Super</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>Up</kbd> | Move Focused Window to Up Side |
+| <kbd>Super</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>Right</kbd> | Move Focused Window to Right Side |
+| <kbd>Super</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>Down</kbd> | Move Focused Window to Down Side |
+| <kbd>Super</kbd> ➜ <kbd>1/2/3/4/5/6/7/8</kbd> | Move to Workspace number ... |
+| <kbd>Super</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>1/2/3/4/5/6/7/8</kbd> | Move Focused Window to Workspace number ... |
+| <kbd>Super</kbd> ➜ <kbd>F12</kbd> | networkmanager_dmenu |
+| <kbd>Super</kbd> ➜ <kbd>Page Up</kbd> | Brightness Menu |
+| <kbd>Super</kbd> ➜ <kbd>Page Down</kbd> | Volume Menu |
+| <kbd>Super</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>E</kbd> | Power Menu |
+| <kbd>Super</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>R</kbd> | Restart/Reconfigure Openbox |
 | <kbd>Print Screen</kbd> | Screenshot Now |
-| <kbd>Super + Print</kbd> | Screenshot Menu |
-| <kbd>Super + Enter</kbd> | Open Terminal |
-| <kbd>Super + Space</kbd> | Show Desktop Menu |
-| <kbd>Super + C</kbd> | Close Window |
-| <kbd>Super + D</kbd> | Toggle Desktop |
-| <kbd>Super + F</kbd> | Toggle Fullscreen |
-| <kbd>Super + L</kbd> | Lockscreen |
-| <kbd>Super + M</kbd> | Music Controller Menu (mpd/spotify) |
-| <kbd>Super + R</kbd> | Launch Apps/Run |
-| <kbd>Super + T</kbd> | Toggle Window Decorations (titlebar, borders, etc.) |
-| <kbd>Super + X</kbd> | Toggle Maximize Window |
-| <kbd>Super + Z</kbd> | Toggle Iconify (minimize focused Window) |
-| <kbd>Alt + Space</kbd> | Show Window Menu |
-| <kbd>Alt + Tab</kbd> | Switch Next App |
-| <kbd>Alt + Shift + Tab</kbd> | Switch Previous App |
+| <kbd>Super</kbd> ➜ <kbd>Print</kbd> | Screenshot Menu |
+| <kbd>Super</kbd> ➜ <kbd>Enter</kbd> | Open Terminal |
+| <kbd>Super</kbd> ➜ <kbd>Space</kbd> | Show Desktop Menu |
+| <kbd>Super</kbd> ➜ <kbd>C</kbd> | Close Window |
+| <kbd>Super</kbd> ➜ <kbd>D</kbd> | Toggle Desktop |
+| <kbd>Super</kbd> ➜ <kbd>F</kbd> | Toggle Fullscreen |
+| <kbd>Super</kbd> ➜ <kbd>L</kbd> | Lockscreen |
+| <kbd>Super</kbd> ➜ <kbd>M</kbd> | Music Controller Menu (mpd/spotify) |
+| <kbd>Super</kbd> ➜ <kbd>R</kbd> | Launch Apps/Run |
+| <kbd>Super</kbd> ➜ <kbd>T</kbd> | Toggle Window Decorations (titlebar, borders, etc.) |
+| <kbd>Super</kbd> ➜ <kbd>X</kbd> | Toggle Maximize Window |
+| <kbd>Super</kbd> ➜ <kbd>Z</kbd> | Toggle Iconify (minimize focused Window) |
+| <kbd>Alt</kbd> ➜ <kbd>Space</kbd> | Show Window Menu |
+| <kbd>Alt</kbd> ➜ <kbd>Tab</kbd> | Switch Next App |
+| <kbd>Alt</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>Tab</kbd> | Switch Previous App |
 | **<u>MEDIA CONTROL</u>** | |
 | <kbd>Brightness Up</kbd> | Brightness Up |
 | <kbd>Brightness Down</kbd> | Brightness Down |
@@ -44,28 +44,28 @@
 | <kbd>Media Prev</kbd> | Previous Song |
 | <kbd>Media Next</kbd> | Next Song |
 | **<u>COMBO</u>** | |
-| <kbd>Super + `Left Click (hold)`</kbd> | Move Window |
-| <kbd>Super + `Right Click (hold)`</kbd> | Resize Window |
-| <kbd>Super + `Scroll Up/Down`</kbd> | Move Workspace Prev/Next |
+| <kbd>Super</kbd> ➜ <kbd>`Left Click (hold)`</kbd> | Move Window |
+| <kbd>Super</kbd> ➜ <kbd>`Right Click (hold)`</kbd> | Resize Window |
+| <kbd>Super</kbd> ➜ <kbd>`Scroll Up/Down`</kbd> | Move Workspace Prev/Next |
 
 <br>
 
 ### Notification
 | Key | Action |
 |:---:|---|
-| <kbd>Ctrl + Escape</kbd> | Show Notification History |
-| <kbd>Ctrl + Space</kbd> | Clear Current Notification |
-| <kbd>Ctrl + Shift + Space</kbd> | Clear All Current Notification |
+| <kbd>Ctrl</kbd> ➜ <kbd>Escape</kbd> | Show Notification History |
+| <kbd>Ctrl</kbd> ➜ <kbd>Space</kbd> | Clear Current Notification |
+| <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>Space</kbd> | Clear All Current Notification |
 
 <br>
 
 ### Clipboard Manager - Parcellite
 | Key | Action |
 |:---:|---|
-| <kbd>Ctrl + Alt + P</kbd> | Show Menu (same as right click on tray) |
-| <kbd>Ctrl + Alt + H</kbd> | Show History |
-| <kbd>Ctrl + Alt + X</kbd> | Show Persistent History |
-| <kbd>Ctrl + Alt + A</kbd> | Show Action |
+| <kbd>Ctrl</kbd> ➜ <kbd>Alt</kbd> ➜ <kbd>P</kbd> | Show Menu (same as right click on tray) |
+| <kbd>Ctrl</kbd> ➜ <kbd>Alt</kbd> ➜ <kbd>H</kbd> | Show History |
+| <kbd>Ctrl</kbd> ➜ <kbd>Alt</kbd> ➜ <kbd>X</kbd> | Show Persistent History |
+| <kbd>Ctrl</kbd> ➜ <kbd>Alt</kbd> ➜ <kbd>A</kbd> | Show Action |
 
 <br>
 
@@ -73,26 +73,26 @@
 | Key | Action |
 |:---:|---|
 | **<u>TAB</u>** | |
-| <kbd>Ctrl + Shift + T</kbd> | New Tab |
-| <kbd>Ctrl + Shift + R</kbd> | Rename Current Tab |
-| <kbd>Ctrl + Shift + W</kbd> | Close Current Tab |
-| <kbd>Ctrl + Page Up</kbd> | Jump Next Tab |
-| <kbd>Ctrl + Page Down</kbd> | Jump Previous Tab |
-| <kbd>Ctrl + Shift + Page Up</kbd> | Move Current Tab to Next |
-| <kbd>Ctrl + Shift + Page Down</kbd> | Move Current Tab to Previous |
+| <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>T</kbd> | New Tab |
+| <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>R</kbd> | Rename Current Tab |
+| <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>W</kbd> | Close Current Tab |
+| <kbd>Ctrl</kbd> ➜ <kbd>Page Up</kbd> | Jump Next Tab |
+| <kbd>Ctrl</kbd> ➜ <kbd>Page Down</kbd> | Jump Previous Tab |
+| <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>Page Up</kbd> | Move Current Tab to Next |
+| <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>Page Down</kbd> | Move Current Tab to Previous |
 | **<u>COPY-PASTE</u>** | |
-| <kbd>Alt + C</kbd> | Copy Selected Text |
-| <kbd>Alt + V</kbd> | Paste Copied Text |
+| <kbd>Alt</kbd> ➜ <kbd>C</kbd> | Copy Selected Text |
+| <kbd>Alt</kbd> ➜ <kbd>V</kbd> | Paste Copied Text |
 | **<u>URL</u>** | |
-| <kbd>Alt + U</kbd> | Activate URL Select |
+| <kbd>Alt</kbd> ➜ <kbd>U</kbd> | Activate URL Select |
 | <kbd>Left/Up/Right/Down</kbd> | Select URL |
 | <kbd>Enter</kbd> | Open Selected URL |
 | <kbd>Escape</kbd> | Deactivate URL Select |
 | **<u>FONT</u>** | |
-| <kbd>Ctrl + +</kbd> | Increase Font Size |
-| <kbd>Ctrl + -</kbd> | Decrease Font Size |
-| <kbd>Ctrl + =</kbd> | Reset Font Size |
-| <kbd>Ctrl + ?</kbd> | Show Font Information |
+| <kbd>Ctrl</kbd> ➜ <kbd>+</kbd> | Increase Font Size |
+| <kbd>Ctrl</kbd> ➜ <kbd>-</kbd> | Decrease Font Size |
+| <kbd>Ctrl</kbd> ➜ <kbd>=</kbd> | Reset Font Size |
+| <kbd>Ctrl</kbd> ➜ <kbd>?</kbd> | Show Font Information |
 
 <br>
 
