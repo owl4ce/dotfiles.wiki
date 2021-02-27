@@ -18,7 +18,7 @@
 | <kbd>Super</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>E</kbd> | Power Menu |
 | <kbd>Super</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>R</kbd> | Restart/Reconfigure Openbox |
 | <kbd>Print Screen</kbd> | Screenshot Now |
-| <kbd>Super</kbd> ➜ <kbd>Print</kbd> | Screenshot Menu |
+| <kbd>Super</kbd> ➜ <kbd>Print Screen</kbd> | Screenshot Menu |
 | <kbd>Super</kbd> ➜ <kbd>Enter</kbd> | Open Terminal |
 | <kbd>Super</kbd> ➜ <kbd>Space</kbd> | Show Desktop Menu |
 | <kbd>Super</kbd> ➜ <kbd>C</kbd> | Close Window |
