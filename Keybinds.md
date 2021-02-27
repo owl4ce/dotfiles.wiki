@@ -1,7 +1,7 @@
 > What is [<kbd>SUPER</kbd>](https://en.wikipedia.org/wiki/Super_key_(keyboard_button)) key? Also [<kbd>MEDIA CONTROL</kbd>](https://en.wikipedia.org/wiki/Media_control_symbols) ?
 
 | Key | Action |
-|:---:|---|
+|---|---|
 | <kbd>Super</kbd> ➜ <kbd>Left</kbd> | Move Window Focus to Left |
 | <kbd>Super</kbd> ➜ <kbd>Up</kbd> | Move Window Focus to Up |
 | <kbd>Super</kbd> ➜ <kbd>Right</kbd> | Move Window Focus to Right |
@@ -52,7 +52,7 @@
 
 ### Notification
 | Key | Action |
-|:---:|---|
+|---|---|
 | <kbd>Ctrl</kbd> ➜ <kbd>Escape</kbd> | Show Notification History |
 | <kbd>Ctrl</kbd> ➜ <kbd>Space</kbd> | Clear Current Notification |
 | <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>Space</kbd> | Clear All Current Notification |
@@ -61,7 +61,7 @@
 
 ### Clipboard Manager - Parcellite
 | Key | Action |
-|:---:|---|
+|---|---|
 | <kbd>Ctrl</kbd> ➜ <kbd>Alt</kbd> ➜ <kbd>P</kbd> | Show Menu (same as right click on tray) |
 | <kbd>Ctrl</kbd> ➜ <kbd>Alt</kbd> ➜ <kbd>H</kbd> | Show History |
 | <kbd>Ctrl</kbd> ➜ <kbd>Alt</kbd> ➜ <kbd>X</kbd> | Show Persistent History |
@@ -71,7 +71,7 @@
 
 ### URxvt
 | Key | Action |
-|:---:|---|
+|---|---|
 | **<u>TAB</u>** | |
 | <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>T</kbd> | New Tab |
 | <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>R</kbd> | Rename Current Tab |
@@ -106,7 +106,7 @@ Please refer to [here](https://mpv.io/manual/master/).
 
 ### Mouse on notification
 | Key | Action |
-|:---:|---|
+|---|---|
 | <kbd>`Left Click`</kbd> | Clear Current Notification |
 | <kbd>`Right Click`</kbd> | Clear All Current Notification |
 | <kbd>`Middle Click`</kbd> | Action (e.g: open links) |
@@ -115,7 +115,7 @@ Please refer to [here](https://mpv.io/manual/master/).
 
 ### Mouse on the desktop
 | Key | Action |
-|:---:|---|
+|---|---|
 | <kbd>`Right Click`</kbd> | Show Desktop Menu |
 | <kbd>`Middle Click`</kbd> | Show Desktop Workspace |
 | <kbd>`Scroll Up/Down`</kbd> | Move Workspace Prev/Next |
@@ -124,7 +124,7 @@ Please refer to [here](https://mpv.io/manual/master/).
 
 ### Mouse on window titlebar
 | Key | Action |
-|:---:|---|
+|---|---|
 | <kbd>`Hover`</kbd> | Focus and Raise Window |
 | <kbd>`Left Click`</kbd> | Focus and Raise Window |
 | <kbd>`Right Click`</kbd> | Show Window Menu |
