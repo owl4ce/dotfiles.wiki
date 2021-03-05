@@ -54,7 +54,7 @@
 | `~/.config/viewnior/`                 | Viewnior image viewer configuration files                 | recommended, depending on your needs                      |
 | **`~/.config/xfce4/`**                | Thunar file manager (sidebar) configuration files         | **recommended**, depending on your default file manager   |
 | **`~/.config/picom.conf`**            | Picom compositor configuration file                       | **yes**                                                   |
-| **`~/.fonts/`**                       | A bunch of fonts                                          | **yes**                                                   |
+| **`~/.fonts/`**                       | A bunch of required fonts                                 | **yes**                                                   |
 | **`~/.icons/`**                       | Papirus-custom and gladient icons pack                    | **yes**                                                   |
 | **`~/.local/`**                       | NetworkManager-dmenu (modded) and ncmpcpp app launcher    | **yes**, depending on your default music player and needs |
 | **`~/.lyrics/`**                      | Ncmpcpp lyrics directory                                  | **yes**, depending on your default music player           |
@@ -65,7 +65,7 @@
 | **`~/.themes/`**                      | GTK and openbox themes                                    | **yes**                                                   |
 | **`~/.urxvt/`**                       | Rxvt-unicode terminal extensions                          | **yes**, depending on your default terminal               |
 | **`~/.wallpaper/`**                   | A bunch of included wallpapers                            | **yes**, depending on your needs                          |
-| **`~/.gtkrc-2.0`**                    | GTK-2.0 configuration files                               | **yes**                                                   |
+| **`~/.gtkrc-2.0`**                    | GTK-2.0 configuration file                                | **yes**                                                   |
 | `~/.nanorc`                           | GNU Nano text editor configuration file                   | recommended, depending on your needs                      |
 | **`~/.owl4ce_var`**                   | The heart of all scripts                                  | **yes**                                                   |
 | **`~/.Xresources`**                   | Rxvt-unicode terminal configuration file                  | **yes**, depending on your default terminal               |
