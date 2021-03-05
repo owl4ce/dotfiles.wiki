@@ -6,6 +6,5 @@
 ## Available Wiki
 * [**Detailed Environment**](./Detailed-Environment)
 * [**Keybinds**](./Keybinds)
-<p align="right"><a href="./."><kbd>Wallpapers List</kbd></a></p>
 
 ##  
