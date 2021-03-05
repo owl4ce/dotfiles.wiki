@@ -12,11 +12,11 @@
 | **Lockscreen**                 | `slimlock`                                                                                             |
 | **Sessions Locker**            | [`xautolock`](https://wiki.archlinux.org/index.php/Session_lock#xautolock)                             |
 | **Clipboard Manager**          | `parcellite` `xclip`                                                                                   |
-| **Calendar Pop-up** <u>tint2</u> | [`gsimplecal`](https://github.com/dmedvinsky/gsimplecal)                                           |
+| **Calendar Pop-up** <u>tint2</u> | [`gsimplecal`](https://github.com/dmedvinsky/gsimplecal)                                             |
 | **Authentication Agent**       | [`lxpolkit`](https://wiki.archlinux.org/index.php/Polkit)                                              |
 | **Network Manager**            | `NetworkManager` [`networkmanager_dmenu`](https://github.com/firecat53/networkmanager-dmenu)           |
 | **QT Themer** <u>gtk2</u>      | `qt5-styleplugins`                                                                                     |
-| **GTK Themer** <u>live reload</u> | `lxappearance` [`xsettingsd`](https://github.com/derat/xsettingsd)                                |
+| **GTK Themer** <u>live reload</u> | `lxappearance` [`xsettingsd`](https://github.com/derat/xsettingsd)                                  |
 | **Screenshot App**             | `scrot`                                                                                                |
 | **Image Viewer**               | `viewnior`                                                                                             |
 | **Music Player**               | [`spotify`](https://www.spotify.com/us/download/linux/) [`playerctl`](https://github.com/altdesktop/playerctl) |
@@ -26,4 +26,48 @@
 | **CLI System Monitor**         | `htop`                                                                                                 |
 | **CLI System Information**     | [`neofetch`](https://github.com/dylanaraps/neofetch) `w3m`                                             |
 | **Network Connection Info**    | `iproute2` [`wireless-tools`](https://github.com/HewlettPackard/wireless-tools)                        |
-| **Misc Utils** <u>required</u> | `bash` `sed` `awk` `coreutils` `ffmpeg` `imagemagick` `psmisc` `python` `rsync`                                                                |
+| **Misc Utils** <u>required</u> | `bash` `sed` `awk` `coreutils` `ffmpeg` `imagemagick` `psmisc` `python` `rsync`                        |
+
+| Directory and Files                   | Usability                                                 | Is Required?                                              |
+| ------------------------------------- | --------------------------------------------------------- | --------------------------------------------------------- |
+| `~/.color-toys/`                      | A collection of scripts for color testing in the terminal | recommended, depending on your needs                      |
+| **`~/.config/`**                      |                                                           |                                                           |
+| `~/.config/BetterDiscord/`            | BetterDiscord configuration files                         | recommended, depending on your needs                      |
+| **`~/.config/dunst/`**                | Dunst notification daemon configuration files             | **yes**                                                   |
+| `~/.config/geany/`                    | Geany IDE configuration files                             | recommended, depending on your needs                      |
+| `~/.config/GIMP/`                     | GIMP editor configuration files                           | recommended, depending on your needs                      |
+| **`~/.config/gtk-3.0/`**              | GTK-3.0 configuration file                                | **yes**                                                   |
+| `~/.config/htop/`                     | Htop process viewer configuration file                    | recommended, depending on your needs                      |
+| `~/.config/mpv/`                      | MPV media player configuration files                      | recommended, depending on your needs                      |
+| `~/.config/neofetch/`                 | Neofetch system information configuration files           | recommended, depending on your needs                      |
+| **`~/.config/networkmanager-dmenu/`** | NetworkManager-dmenu configuration files                  | **recommended**, depending on your needs                  |
+| `~/.config/nvim/`                     | Neovim text editor configuration files                    | recommended, depending on your needs                      |
+| **`~/.config/obmenu-generator/`**     | Openbox menu generator configuration files                | **yes**                                                   |
+| **`~/.config/openbox/`**              | All Openbox configuration files and all related scripts   | **yes**                                                   |
+| **`~/.config/parcellite/`**           | Parcellite clipboard manager configuration file           | **yes**                                                   |
+| **`~/.config/rofi/`**                 | Rofi advanced application launcher configuration files    | **yes**                                                   |
+| **`~/.config/termite/`**              | Termite terminal configuration files                      | **yes**, depending on your default terminal               |
+| **`~/.config/Thunar/`**               | Thunar file manager (right-click) configuration files     | **recommended**, depending on your default file manager   |
+| **`~/.config/tint2/`**                | Tint2 panel configuration files                           | **yes**                                                   |
+| `~/.config/viewnior/`                 | Viewnior image viewer configuration files                 | recommended, depending on your needs                      |
+| **`~/.config/xfce4/`**                | Thunar file manager (sidebar) configuration files         | **recommended**, depending on your default file manager   |
+| **`~/.config/picom.conf`**            | Picom compositor configuration file                       | **yes**                                                   |
+| **`~/.fonts/`**                       | A bunch of fonts                                          | **yes**                                                   |
+| **`~/.icons/`**                       | Papirus-custom and gladient icon pack                     | **yes**                                                   |
+| **`~/.local/`**                       | NetworkManager-dmenu (modded) and ncmpcpp app launcher    | **yes**, depending on your default music player and needs |
+| **`~/.lyrics/`**                      | Ncmpcpp lyrics directory                                  | **yes**, depending on your default music player           |
+| **`~/.mpd/`**                         | MPD music player configuration files                      | **yes**, depending on your default music player           |
+| **`~/.ncmpcpp/`**                     | Ncmpcpp configuration files and all related scripts       | **yes**, depending on your default music player           |
+| `~/.oh-my-zsh/`                       | Oh-My-Zsh framework themes                                | recommended, depending on your needs                      |
+| **`~/.scripts/`**                     | All related scripts                                       | **yes**                                                   |
+| **`~/.themes/`**                      | GTK and openbox themes                                    | **yes**                                                   |
+| **`~/.urxvt/`**                       | Rxvt-unicode terminal extensions                          | **yes**, depending on your default terminal               |
+| **`~/.wallpapers/`**                  | A bunch of included wallpapers                            | **yes**, depending on your needs                          |
+| **`~/.gtkrc-2.0`**                    | GTK-2.0 configuration files                               | **yes**                                                   |
+| `~/.nanorc`                           | GTK-2.0 configuration file                                | recommended, depending on your needs                      |
+| **`~/.owl4ce_var`**                   | The heart of all scripts                                  | **yes**                                                   |
+| **`~/.Xresources`**                   | Rxvt-unicode terminal configuration file                  | **yes**, depending on your default terminal               |
+| **`~/.xsettingsd`**                   | Xsettingsd configuration file - GTK+ live reload trigger  | **yes**                                                   |
+| `~/.zshrc`                            | Oh-My-Zsh framework configuration file                    | recommended, depending on your needs                      |
+
+> Those in **bold** print are highly required/recommended because otherwise setup might be flawed.
