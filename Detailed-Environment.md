@@ -64,7 +64,7 @@
 | **`~/.scripts/`**                     | All related scripts                                       | **yes**                                                   |
 | **`~/.themes/`**                      | GTK and openbox themes                                    | **yes**                                                   |
 | **`~/.urxvt/`**                       | Rxvt-unicode terminal extensions                          | **yes**, depending on your default terminal               |
-| **`~/.wallpapers/`**                  | A bunch of included wallpapers                            | **yes**, depending on your needs                          |
+| **`~/.wallpaper/`**                   | A bunch of included wallpapers                            | **yes**, depending on your needs                          |
 | **`~/.gtkrc-2.0`**                    | GTK-2.0 configuration files                               | **yes**                                                   |
 | `~/.nanorc`                           | GTK-2.0 configuration file                                | recommended, depending on your needs                      |
 | **`~/.owl4ce_var`**                   | The heart of all scripts                                  | **yes**                                                   |
