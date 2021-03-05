@@ -55,7 +55,7 @@
 | **`~/.config/xfce4/`**                | Thunar file manager (sidebar) configuration files         | **recommended**, depending on your default file manager   |
 | **`~/.config/picom.conf`**            | Picom compositor configuration file                       | **yes**                                                   |
 | **`~/.fonts/`**                       | A bunch of fonts                                          | **yes**                                                   |
-| **`~/.icons/`**                       | Papirus-custom and gladient icon pack                     | **yes**                                                   |
+| **`~/.icons/`**                       | Papirus-custom and gladient icons pack                    | **yes**                                                   |
 | **`~/.local/`**                       | NetworkManager-dmenu (modded) and ncmpcpp app launcher    | **yes**, depending on your default music player and needs |
 | **`~/.lyrics/`**                      | Ncmpcpp lyrics directory                                  | **yes**, depending on your default music player           |
 | **`~/.mpd/`**                         | MPD music player configuration files                      | **yes**, depending on your default music player           |
@@ -69,7 +69,7 @@
 | `~/.nanorc`                           | GTK-2.0 configuration file                                | recommended, depending on your needs                      |
 | **`~/.owl4ce_var`**                   | The heart of all scripts                                  | **yes**                                                   |
 | **`~/.Xresources`**                   | Rxvt-unicode terminal configuration file                  | **yes**, depending on your default terminal               |
-| **`~/.xsettingsd`**                   | Xsettingsd configuration file - GTK+ live reload trigger  | **yes**                                                   |
+| **`~/.xsettingsd`**                   | Xsettingsd configuration file                             | **yes**                                                   |
 | `~/.zshrc`                            | Oh-My-Zsh framework configuration file                    | recommended, depending on your needs                      |
 
 > Those in **bold** print are highly required/recommended because otherwise setup might be flawed.
