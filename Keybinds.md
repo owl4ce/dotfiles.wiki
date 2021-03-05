@@ -16,7 +16,7 @@
 | <kbd>Super</kbd> ➜ <kbd>Page Up</kbd> | Brightness Menu |
 | <kbd>Super</kbd> ➜ <kbd>Page Down</kbd> | Volume Menu |
 | <kbd>Super</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>E</kbd> | Power Menu |
-| <kbd>Super</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>R</kbd> | Restart/Reconfigure Openbox |
+| <kbd>Super</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>R</kbd> | Restart UI |
 | <kbd>Print Screen</kbd> | Screenshot Now |
 | <kbd>Super</kbd> ➜ <kbd>Print Screen</kbd> | Screenshot Menu |
 | <kbd>Super</kbd> ➜ <kbd>Enter</kbd> | Open Terminal |
