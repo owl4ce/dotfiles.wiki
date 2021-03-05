@@ -26,7 +26,8 @@
 | **CLI System Monitor**         | `htop`                                                                                                 |
 | **CLI System Information**     | [`neofetch`](https://github.com/dylanaraps/neofetch) `w3m`                                             |
 | **Network Connection Info**    | `iproute2` [`wireless-tools`](https://github.com/HewlettPackard/wireless-tools)                        |
-| **Misc Utils** <u>required</u> | `bash` `sed` `awk` `coreutils` `ffmpeg` `imagemagick` `psmisc` `python` `rsync`                        |
+| **Misc Utils** <u>required</u> | `bash` `sed` `awk` `coreutils` `ffmpeg` `imagemagick` `psmisc` `python` `rsync` `
+gtk-engine-murrine` |
 
 <h2></h2>
 
