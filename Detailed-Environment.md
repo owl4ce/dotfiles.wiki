@@ -28,6 +28,8 @@
 | **Network Connection Info**    | `iproute2` [`wireless-tools`](https://github.com/HewlettPackard/wireless-tools)                        |
 | **Misc Utils** <u>required</u> | `bash` `sed` `awk` `coreutils` `ffmpeg` `imagemagick` `psmisc` `python` `rsync`                        |
 
+<h2></h2>
+
 | Directory and Files                   | Usability                                                 | Is Required?                                              |
 | ------------------------------------- | --------------------------------------------------------- | --------------------------------------------------------- |
 | `~/.color-toys/`                      | A collection of scripts for color testing in the terminal | recommended, depending on your needs                      |
