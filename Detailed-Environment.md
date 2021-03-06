@@ -39,7 +39,7 @@
 | `~/.config/geany/`                    | Geany IDE configuration files                             | recommended, depending on your needs                      |
 | `~/.config/GIMP/`                     | GIMP editor configuration files                           | recommended, depending on your needs                      |
 | **`~/.config/gtk-3.0/`**              | GTK-3.0 configuration file                                | **yes**                                                   |
-| `~/.config/htop/`                     | Htop process viewer configuration file                    | recommended, depending on your needs                      |
+| `~/.config/htop/`                     | Htop system monitoring configuration file                 | recommended, depending on your needs                      |
 | `~/.config/mpv/`                      | MPV media player configuration files                      | recommended, depending on your needs                      |
 | `~/.config/neofetch/`                 | Neofetch system information configuration files           | recommended, depending on your needs                      |
 | **`~/.config/networkmanager-dmenu/`** | NetworkManager-dmenu configuration files                  | **recommended**, depending on your needs                  |
