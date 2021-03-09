@@ -102,6 +102,9 @@ Please refer to [here](https://pkgbuild.com/~jelle/ncmpcpp/).
 ### Mpv
 Please refer to [here](https://mpv.io/manual/master/).
 
+### Thunar
+Please refer to [here](https://docs.xfce.org/xfce/thunar/faq#how_do_i_assign_different_keyboard_shortcuts).
+
 <br>
 
 ### Mouse on notification
