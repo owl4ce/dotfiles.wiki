@@ -46,7 +46,7 @@
 | **<u>COMBO</u>** | |
 | <kbd>Super</kbd> ➜ <kbd>`Left Click (hold)`</kbd> | Move Window |
 | <kbd>Super</kbd> ➜ <kbd>`Right Click (hold)`</kbd> | Resize Window |
-| <kbd>Super</kbd> ➜ <kbd>`Scroll Up/Down`</kbd> | Move Workspace Prev/Next |
+| <kbd>Super</kbd> ➜ <kbd>`Scroll Up`</kbd> / <kbd>`Scroll Down`</kbd> | Move Workspace Prev/Next |
 
 <br>
 
@@ -72,12 +72,12 @@
 ### URxvt
 | Key | Action |
 |---|---|
+| <kbd>Ctrl</kbd> ➜ <kbd>Up</kbd> | Scroll Up by One Line |
+| <kbd>Ctrl</kbd> ➜ <kbd>Down</kbd> | Scroll Down by One Line |
+| <kbd>Ctrl</kbd> ➜ <kbd>Home</kbd> | Scroll Up to Top |
+| <kbd>Ctrl</kbd> ➜ <kbd>End</kbd> | Scroll Down to Bottom |
 | <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>C</kbd> | Copy Selected Text |
 | <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>V</kbd> | Paste Copied Text |
-| <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>Up</kbd> | Scroll up by one line |
-| <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>Down</kbd> | Scroll down by one line |
-| <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>Home</kbd> | Scroll up to top |
-| <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>End</kbd> | Scroll down to bottom |
 | **<u>TABBED EXTENDED</u>** | |
 | <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>T</kbd> | New Tab |
 | <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>R</kbd> | Rename Current Tab |
