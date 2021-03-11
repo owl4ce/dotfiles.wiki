@@ -72,7 +72,13 @@
 ### URxvt
 | Key | Action |
 |---|---|
-| **<u>TAB</u>** | |
+| <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>C</kbd> | Copy Selected Text |
+| <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>V</kbd> | Paste Copied Text |
+| <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>Up</kbd> | Scroll up by one line |
+| <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>Down</kbd> | Scroll down by one line |
+| <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>Home</kbd> | Scroll up to top |
+| <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>End</kbd> | Scroll down to bottom |
+| **<u>TABBED EXTENDED</u>** | |
 | <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>T</kbd> | New Tab |
 | <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>R</kbd> | Rename Current Tab |
 | <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>W</kbd> | Close Current Tab |
@@ -80,19 +86,18 @@
 | <kbd>Ctrl</kbd> ➜ <kbd>Page Down</kbd> | Jump Previous Tab |
 | <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>Page Up</kbd> | Move Current Tab to Next |
 | <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>Page Down</kbd> | Move Current Tab to Previous |
-| **<u>COPY-PASTE</u>** | |
-| <kbd>Alt</kbd> ➜ <kbd>C</kbd> | Copy Selected Text |
-| <kbd>Alt</kbd> ➜ <kbd>V</kbd> | Paste Copied Text |
-| **<u>URL</u>** | |
+| **<u>URL SELECTION</u>** | |
 | <kbd>Alt</kbd> ➜ <kbd>U</kbd> | Activate URL Select |
 | <kbd>Left</kbd> / <kbd>Up</kbd> / <kbd>Right</kbd> / <kbd>Down</kbd> | Select URL |
 | <kbd>Enter</kbd> | Open Selected URL |
 | <kbd>Escape</kbd> | Deactivate URL Select |
-| **<u>FONT</u>** | |
+| **<u>RESIZE FONT</u>** | |
 | <kbd>Ctrl</kbd> ➜ <kbd>+</kbd> | Increase Font Size |
 | <kbd>Ctrl</kbd> ➜ <kbd>-</kbd> | Decrease Font Size |
 | <kbd>Ctrl</kbd> ➜ <kbd>=</kbd> | Reset Font Size |
 | <kbd>Ctrl</kbd> ➜ <kbd>?</kbd> | Show Font Information |
+| **<u>COMBO</u>** | |
+| <kbd>Ctrl</kbd> ➜ <kbd>`Right Click (hold)`</kbd> | Show Menu Options |
 
 <br>
 
