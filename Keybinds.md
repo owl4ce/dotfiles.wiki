@@ -89,7 +89,7 @@
 | **<u>URL SELECTION</u>** | |
 | <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>U</kbd> | Activate URL Select |
 | <kbd>Left</kbd> / <kbd>Up</kbd> / <kbd>Right</kbd> / <kbd>Down</kbd> | Select URL |
-| <kbd>Enter</kbd> | Open Selected URL |
+| <kbd>Enter</kbd> / <kbd>`Middle Click`</kbd> | Open Selected URL |
 | <kbd>Escape</kbd> | Deactivate URL Select |
 | **<u>RESIZE FONT</u>** | |
 | <kbd>Ctrl</kbd> ➜ <kbd>+</kbd> | Increase Font Size |
