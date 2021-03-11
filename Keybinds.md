@@ -87,7 +87,7 @@
 | <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>Page Up</kbd> | Move Current Tab to Next |
 | <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>Page Down</kbd> | Move Current Tab to Previous |
 | **<u>URL SELECTION</u>** | |
-| <kbd>Control</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>U</kbd> | Activate URL Select |
+| <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>U</kbd> | Activate URL Select |
 | <kbd>Left</kbd> / <kbd>Up</kbd> / <kbd>Right</kbd> / <kbd>Down</kbd> | Select URL |
 | <kbd>Enter</kbd> | Open Selected URL |
 | <kbd>Escape</kbd> | Deactivate URL Select |
