@@ -98,6 +98,8 @@
 | <kbd>Ctrl</kbd> ➜ <kbd>?</kbd> | Show Font Information |
 | **<u>COMBO</u>** | |
 | <kbd>Ctrl</kbd> ➜ <kbd>`Right Click (hold)`</kbd> | Show Menu Options |
+| **<u>ZSH (+OMZ)</u>** | |
+| <kbd>Ctrl</kbd> ➜ <kbd>F</kbd> | Auto Complete (history) |
 
 <br>
 
