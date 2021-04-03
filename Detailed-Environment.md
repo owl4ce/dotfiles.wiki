@@ -18,6 +18,7 @@
 | **QT Themer** <u>gtk2</u>      | `qt5-styleplugins`                                                                                     |
 | **GTK Themer** <u>live reload</u> | `lxappearance` [`xsettingsd`](https://github.com/derat/xsettingsd)                                  |
 | **Screenshot App**             | `scrot`                                                                                                |
+| **Archive Manager**            | `file-roller` *see [archive support](https://archlinux.org/packages/extra/x86_64/file-roller/)         |
 | **Image Viewer**               | `viewnior`                                                                                             |
 | **Music Player**               | [`spotify`](https://www.spotify.com/us/download/linux/) [`playerctl`](https://github.com/altdesktop/playerctl) |
 | **Video Player**               | `mpv`                                                                                                  |
