@@ -3,7 +3,7 @@
 > **My preferences**  
 > Some of this is already in the package manager
 
-| Items                          | Values                                                                                                 |
+| Components                     | Packages/programs                                                                                      |
 |--------------------------------|--------------------------------------------------------------------------------------------------------|
 | **Audio Volume Control**       | `alsa-utils` `pavucontrol`                                                                             |
 | **Brightness Handler**         | [`brightnessctl`](https://github.com/Hummer12007/brightnessctl)                                        |
