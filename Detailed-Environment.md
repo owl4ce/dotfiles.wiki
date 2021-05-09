@@ -3,7 +3,7 @@
 > **My preferences**  
 > Some of this is already in the package manager
 
-| Components                     | Packages/programs                                                                                      |
+| Components                     | Packages / Programs                                                                                    |
 |--------------------------------|--------------------------------------------------------------------------------------------------------|
 | **Audio Volume Control**       | `alsa-utils` `pavucontrol`                                                                             |
 | **Brightness Handler**         | [`brightnessctl`](https://github.com/Hummer12007/brightnessctl)                                        |
@@ -30,6 +30,8 @@
 | **Misc Utils** <u>required</u> | `bash` `sed` `awk` `coreutils` `xorg-xprop` `xorg-xwininfo` `ffmpeg` `imagemagick` `psmisc` `python` |
 
 <h2></h2>
+
+> Below in **bold** print are highly required/recommended because otherwise setup might be flawed.
 
 | Directory and Files                   | Usability                                                 | Is Required?                                              |
 | ------------------------------------- | --------------------------------------------------------- | --------------------------------------------------------- |
@@ -72,5 +74,3 @@
 | **`~/.Xresources`**                   | Rxvt-unicode terminal configuration file                  | **yes**, depending on your default terminal               |
 | **`~/.xsettingsd`**                   | Xsettingsd configuration file                             | **yes**                                                   |
 | `~/.zshrc`                            | Oh-My-Zsh framework configuration file                    | recommended, depending on your needs                      |
-
-> Those in **bold** print are highly required/recommended because otherwise setup might be flawed.
