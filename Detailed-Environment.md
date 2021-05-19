@@ -5,7 +5,7 @@
 
 | Components                     | Packages / Programs                                                                                    |
 |--------------------------------|--------------------------------------------------------------------------------------------------------|
-| **Audio Volume Control**       | `alsa-utils` `pavucontrol`                                                                             |
+| **Audio Volume Control**       | `alsa-utils` `pavucontrol` (pulseaudio/pipewire)                                                       |
 | **Brightness Handler**         | [`brightnessctl`](https://github.com/Hummer12007/brightnessctl)                                        |
 | **Wallpaper Setter**           | `nitrogen`                                                                                             |
 | **Power Manager**              | `xfce4-power-manager`                                                                                  |
@@ -13,7 +13,7 @@
 | **Sessions Locker**            | [`xautolock`](https://wiki.archlinux.org/index.php/Session_lock#xautolock)                             |
 | **Clipboard Manager**          | `parcellite` `xclip`                                                                                   |
 | **Calendar Pop-up** <u>tint2</u> | [`gsimplecal`](https://github.com/dmedvinsky/gsimplecal)                                             |
-| **Authentication Agent**       | [`lxpolkit`](https://wiki.archlinux.org/index.php/Polkit)                                              |
+| **Authentication Agent**       | `polkit-gnome` or [`lxpolkit`](https://wiki.archlinux.org/index.php/Polkit) (lxsession)                |
 | **Network Manager**            | `NetworkManager` [`networkmanager_dmenu`](https://github.com/firecat53/networkmanager-dmenu)           |
 | **QT Themer** <u>gtk2</u>      | `qt5-styleplugins`                                                                                     |
 | **GTK Themer** <u>live reload</u> | `lxappearance` [`xsettingsd`](https://github.com/derat/xsettingsd)                                  |
