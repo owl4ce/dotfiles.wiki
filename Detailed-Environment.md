@@ -9,13 +9,13 @@
 | **Brightness Handler**         | [`brightnessctl`](https://github.com/Hummer12007/brightnessctl)                                        |
 | **Wallpaper Setter**           | `nitrogen`                                                                                             |
 | **Power Manager**              | `xfce4-power-manager`                                                                                  |
-| **Lockscreen**                 | `slimlock`                                                                                             |
+| **Lockscreen**                 | `slimlock` (deprecated)                                                                                |
 | **Sessions Locker**            | [`xautolock`](https://wiki.archlinux.org/index.php/Session_lock#xautolock)                             |
 | **Clipboard Manager**          | `parcellite` `xclip`                                                                                   |
 | **Calendar Pop-up** <u>tint2</u> | [`gsimplecal`](https://github.com/dmedvinsky/gsimplecal)                                             |
 | **Authentication Agent**       | `polkit-gnome` or [`lxpolkit`](https://wiki.archlinux.org/index.php/Polkit) (lxsession)                |
-| **Network Manager**            | `NetworkManager` [`networkmanager_dmenu`](https://github.com/firecat53/networkmanager-dmenu)           |
-| **QT Themer** <u>gtk2</u>      | `qt5-styleplugins`                                                                                     |
+| **Network Manager**            | `NetworkManager` + [`networkmanager_dmenu`](https://github.com/firecat53/networkmanager-dmenu) or single [IWD](https://wiki.archlinux.org/title/Iwd) |
+| **QT Themer** <u>gtk2</u>      | [`qtstyleplugins`](https://github.com/qt/qtstyleplugins)                                               |
 | **GTK Themer** <u>live reload</u> | `lxappearance` [`xsettingsd`](https://github.com/derat/xsettingsd)                                  |
 | **Screenshot App**             | `scrot`                                                                                                |
 | **Archive Manager**            | `file-roller` *see [archive support](https://archlinux.org/packages/extra/x86_64/file-roller/)         |
