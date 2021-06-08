@@ -113,6 +113,8 @@ Please refer to [here](https://mpv.io/manual/master/).
 ### Thunar
 Please refer to [here](https://docs.xfce.org/xfce/thunar/faq#how_do_i_assign_different_keyboard_shortcuts).
 [See current setup](https://github.com/owl4ce/dotfiles/blob/main/.config/Thunar/accels.scm).
+> <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>T</kbd>  
+> to open Terminal.
 
 <br>
 
