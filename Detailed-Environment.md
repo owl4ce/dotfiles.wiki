@@ -72,5 +72,5 @@
 | `~/.nanorc`                           | GNU Nano text editor configuration file                   | recommended, depending on your needs                      |
 | **`~/.owl4ce_var`**                   | The heart of all scripts                                  | **yes**                                                   |
 | **`~/.Xresources`**                   | Rxvt-unicode terminal configuration file                  | **yes**, depending on your default terminal               |
-| **`~/.xsettingsd`**                   | Xsettingsd configuration file                             | **yes**                                                   |
+| **`~/.xsettingsd`**                   | Xsettingsd configuration file                             | **recommended**, but actually optional                                                  |
 | `~/.zshrc`                            | Oh-My-Zsh framework configuration file                    | recommended, depending on your needs                      |
