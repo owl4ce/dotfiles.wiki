@@ -22,6 +22,7 @@
 | **Image Viewer**               | `viewnior`                                                                                             |
 | **Music Player**               | [`spotify`](https://www.spotify.com/us/download/linux/) [`playerctl`](https://github.com/altdesktop/playerctl) |
 | **Video Player**               | `mpv`                                                                                                  |
+| **Ebook Reader**               | `zathura`                                                                                              |
 | **Graphic Editor**             | `gimp-2.10`                                                                                            |
 | **CLI Music Player**           | `mpd` `mpc` [`ncmpcpp`](https://github.com/ncmpcpp/ncmpcpp)                                            |
 | **CLI System Monitor**         | `htop`                                                                                                 |
@@ -56,6 +57,7 @@
 | **`~/.config/tint2/`**                | Tint2 panel configuration files                           | **yes**                                                   |
 | `~/.config/viewnior/`                 | Viewnior image viewer configuration files                 | recommended, depending on your needs                      |
 | **`~/.config/xfce4/`**                | Thunar file manager (sidebar) configuration files         | **recommended**, depending on your default file manager   |
+| `~/.config/zathura/`                  | Zathura document viewer configuration file                | recommended, depending on your needs                      |
 | **`~/.config/picom.conf`**            | Picom compositor configuration file                       | **yes**                                                   |
 | **`~/.fonts/`**                       | A bunch of required fonts                                 | **yes**                                                   |
 | **`~/.icons/`**                       | Papirus-custom and gladient icons pack                    | **yes**                                                   |
