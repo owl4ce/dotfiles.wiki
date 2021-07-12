@@ -1,7 +1,7 @@
 ### :octocat: Have you seen [some](https://github.com/owl4ce/dotfiles#octocat-hi-there-thanks-for-visiting-) of it?
 
 > **My preferences**  
-> Some of this is already in the package manager
+> Some of these are already in the package manager.
 
 | Components                     | Packages / Programs                                                                                    |
 |--------------------------------|--------------------------------------------------------------------------------------------------------|
