@@ -22,8 +22,8 @@
 | **Image Viewer**               | `viewnior`                                                                                             |
 | **Music Player**               | [`spotify`](https://www.spotify.com/us/download/linux/) [`playerctl`](https://github.com/altdesktop/playerctl) |
 | **Video Player**               | `mpv`                                                                                                  |
-| **Ebook Reader**               | `zathura`                                                                                              |
 | **Graphic Editor**             | `gimp-2.10`                                                                                            |
+| **Document Viewer**            | `zathura`                                                                                              |
 | **CLI Music Player**           | `mpd` `mpc` [`ncmpcpp`](https://github.com/ncmpcpp/ncmpcpp)                                            |
 | **CLI System Monitor**         | `htop`                                                                                                 |
 | **CLI System Information**     | [`neofetch`](https://github.com/dylanaraps/neofetch) `w3m`                                             |
