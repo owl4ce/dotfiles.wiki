@@ -27,7 +27,7 @@
 | **CLI Music Player**           | `mpd` `mpc` [`ncmpcpp`](https://github.com/ncmpcpp/ncmpcpp)                                            |
 | **CLI System Monitor**         | `htop`                                                                                                 |
 | **CLI System Information**     | [`neofetch`](https://github.com/dylanaraps/neofetch) `w3m`                                             |
-| **Network Connection Info**    | `iproute2` [`wireless-tools`](https://github.com/HewlettPackard/wireless-tools)                        |
+| **Network Information**        | `iproute2` [`wireless-tools`](https://github.com/HewlettPackard/wireless-tools)                        |
 | **Misc Utils** <u>required</u> | `bash` `sed` `coreutils` `psmisc` `xorg-xprop` `xorg-xwininfo` `ffmpeg` `imagemagick` `python`         |
 
 <h2></h2>
