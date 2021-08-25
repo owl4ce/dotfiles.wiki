@@ -16,13 +16,13 @@
 | **Authentication Agent**       | `polkit-gnome` or [`lxpolkit/lxsession`](https://wiki.archlinux.org/index.php/Polkit)                |
 | **Network Manager**            | (`NetworkManager` + [`networkmanager_dmenu`](https://github.com/firecat53/networkmanager-dmenu)) or (single [IWD](https://wiki.archlinux.org/title/Iwd)) |
 | **QT Themer** <u>gtk2</u>      | [`qtstyleplugins`](https://github.com/qt/qtstyleplugins)                                               |
-| **GTK Themer** <u>live reload</u> | `lxappearance` [`xsettingsd`](https://github.com/derat/xsettingsd) (very optional)                  |
+| **GTK+ Themer** <u>live reload</u> | `lxappearance` [`xsettingsd`](https://github.com/derat/xsettingsd) (very optional)                  |
 | **Screenshot App**             | `scrot`                                                                                                |
 | **Archive Manager**            | `file-roller` ^[see archive support](https://archlinux.org/packages/extra/x86_64/file-roller/)         |
 | **Image Viewer**               | `viewnior`                                                                                             |
 | **Music Player**               | [`spotify`](https://www.spotify.com/us/download/linux/) [`playerctl`](https://github.com/altdesktop/playerctl) |
 | **Video Player**               | `mpv`                                                                                                  |
-| **Graphic Editor**             | `gimp-2.10` `inkscape`                                                                                 |
+| **Graphics Editor**            | `gimp-2.10` `inkscape`                                                                                 |
 | **Document Viewer**            | `zathura`                                                                                              |
 | **CLI Music Player**           | `mpd` `mpc` [`ncmpcpp`](https://github.com/ncmpcpp/ncmpcpp)                                            |
 | **CLI System Monitor**         | `htop`                                                                                                 |
