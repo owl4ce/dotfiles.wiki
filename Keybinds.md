@@ -107,7 +107,7 @@
 ### Ncmpcpp
 Please refer to [here](https://pkgbuild.com/~jelle/ncmpcpp/).
 
-### Mpv
+### MPV
 Please refer to [here](https://mpv.io/manual/master/).
 
 ### Thunar
