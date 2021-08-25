@@ -1,5 +1,5 @@
-> What is [<kbd>SUPER</kbd>](https://en.wikipedia.org/wiki/Super_key_(keyboard_button)) key? Also [<kbd>MEDIA CONTROL</kbd>](https://en.wikipedia.org/wiki/Media_control_symbols) ?  
-> *Click the button above!*
+> **What is [<kbd>SUPER</kbd>](https://en.wikipedia.org/wiki/Super_key_(keyboard_button)) key? Also [<kbd>MEDIA CONTROL</kbd>](https://en.wikipedia.org/wiki/Media_control_symbols)?**  
+> Click the button above!
 
 | Key | Action |
 |---|---|
@@ -114,7 +114,7 @@ Please refer to [here](https://mpv.io/manual/master/).
 Please refer to [here](https://docs.xfce.org/xfce/thunar/faq#how_do_i_assign_different_keyboard_shortcuts).
 [See current setup](https://github.com/owl4ce/dotfiles/blob/main/.config/Thunar/accels.scm).
 > <kbd>Ctrl</kbd> ➜ <kbd>Shift</kbd> ➜ <kbd>T</kbd>  
-> to open Terminal Emulator (default: URxvt).
+> Open Terminal Emulator (default: URxvt).
 
 <br>
 
