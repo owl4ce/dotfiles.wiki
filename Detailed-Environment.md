@@ -64,7 +64,7 @@
 | **`~/.lyrics/`**                      | Ncmpcpp lyrics directory.                                 | **yes**, depending on your default music player.          |
 | **`~/.mpd/`**                         | MPD music player configuration files.                     | **yes**, depending on your default music player.          |
 | **`~/.ncmpcpp/`**                     | Ncmpcpp configuration files and all related scripts.      | **yes**, depending on your default music player.          |
-| `~/.oh-my-zsh/`                       | oh-my-zsh framework themes.                               | **recommended**, depending on your needs.                 |
+| **`~/.oh-my-zsh/`**                   | oh-my-zsh framework themes.                               | **recommended**, depending on your needs.                 |
 | **`~/.scripts/`**                     | All related scripts.                                      | **yes**.                                                   |
 | **`~/.themes/`**                      | GTK+ and Openbox themes.                                  | **yes**.                                                  |
 | **`~/.urxvt/`**                       | URxvt terminal emulator extensions.                       | **yes**, depending on your default terminal.              |
@@ -74,4 +74,4 @@
 | **`~/.owl4ce_var`**                   | The heart of all scripts.                                 | **yes**.                                                  |
 | **`~/.Xresources`**                   | URxvt terminal emulator configuration file.               | **yes**, depending on your default terminal.              |
 | **`~/.xsettingsd`**                   | xsettingsd configuration file.                            | **recommended**, but actually optional.              |
-| `~/.zshrc`                            | Zsh with oh-my-zsh framework configuration file.          | recommended, depending on your needs.                     |
+| **`~/.zshrc`**                        | Zsh with oh-my-zsh framework configuration file.          | **recommended**, depending on your needs.                 |
