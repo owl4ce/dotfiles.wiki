@@ -28,7 +28,7 @@
 | **CLI System Monitor**         | `htop`                                                                                                 |
 | **CLI System Information**     | [`neofetch`](https://github.com/dylanaraps/neofetch) `w3m`                                             |
 | **Network Information**        | `iproute2` [`wireless-tools`](https://github.com/HewlettPackard/wireless-tools)                        |
-| **Core Utils** <u>required</u> | `bc` `bash` `coreutils` `ffmpeg` `findutils` `grep` `imagemagick` `psmisc` `python` `sed` `xorg-xprop` `xorg-xwininfo` |
+| **Core Utils** <u>required</u> | `bc` `bash` `coreutils` `ffmpeg` `findutils` `grep` `imagemagick` `procps-ng` `psmisc` `python` `sed` `xorg-xprop` `xorg-xwininfo` |
 
 <h2></h2>
 
