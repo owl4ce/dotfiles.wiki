@@ -1,12 +1,10 @@
-
 <br>
 
-<p align="center"><img alt="" align="center" width="100%" src="https://raw.githubusercontent.com/owl4ce/dotfiles/main/.config/neofetch/images/sakura.png"/></p>
+<img alt="" align="center" width="100%" src="https://raw.githubusercontent.com/owl4ce/dotfiles/ng/EXTRA_JOYFUL/.config/neofetch/images/sakura.png"/>
 
 ## Available Wiki
-* [**Detailed Environment**](./Detailed-Environment)
-* [**Keybinds**](./Keybinds)
+*None.*
 
-##  
+<h2></h2>
 
-<p align="center"><img alt="" align="center" width="100%" src="https://gnupluslinux.com/anime/anime_girls_holding_books/1492531818563.png"/></p>
+<img alt="" align="center" width="100%" src="https://gnupluslinux.com/anime/anime_girls_holding_books/1492531818563.png"/>
